@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TerraKin — Terrain-Aware SE(2) Path Planning on 3D Point Clouds</title>
+  <meta name="description" content="TerraKin: Deterministic terrain-kinematic Hybrid A* path planning in SE(2) for heterogeneous ground vehicles on raw 3D LiDAR point clouds." />
+  <style>
+    :root {
+      --navy: #163a68;
+      --navy-dark: #0f294a;
+      --emerald: #1c8854;
+      --slate: #475569;
+      --ink: #1e293b;
+      --border: #e2e8f0;
+      --bg-soft: #f8fafc;
+      --bg-tint: #f1f5f9;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 0 40px;
+      text-align: center;
+    }
+
+    .venue-badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--navy);
+      background: #e8f0fa;
+      border: 1px solid #c9dcf2;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      line-height: 1.22;
+      font-weight: 700;
+      color: var(--navy-dark);
+      max-width: 860px;
+      margin: 0 auto 18px;
+      letter-spacing: -0.015em;
+    }
+
+    .authors {
+      font-size: 1.12rem;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .affiliation {
+      font-size: 0.96rem;
+      color: var(--slate);
+      margin-bottom: 24px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 18px;
+      border-radius: 7px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: var(--white);
+      border: 1px solid var(--navy);
+    }
+
+    .btn-primary:hover { background: var(--navy-dark); transform: translateY(-1px); }
+
+    .btn-secondary {
+      background: var(--white);
+      color: var(--navy);
+      border: 1px solid #cbd5e1;
+    }
+
+    .btn-secondary:hover { background: var(--bg-soft); border-color: var(--navy); transform: translateY(-1px); }
+
+    section {
+      padding: 42px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    h2 {
+      font-size: 1.48rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    .teaser-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 2px 10px rgba(15, 41, 74, 0.04);
+    }
+
+    .teaser-card img, .figure-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 5px;
+    }
+
+    .caption {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: var(--slate);
+      line-height: 1.55;
+      text-align: justify;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin: 22px 0 8px;
+    }
+
+    .kpi {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 8px;
+      padding: 16px 18px;
+    }
+
+    .kpi.accent { border-top-color: var(--emerald); }
+
+    .kpi-val {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--navy-dark);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .kpi.accent .kpi-val { color: var(--emerald); }
+
+    .kpi-label {
+      font-size: 0.85rem;
+      color: var(--slate);
+      line-height: 1.4;
+    }
+
+    .fig-two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .figure-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 14px;
+    }
+
+    .figure-card h3 {
+      font-size: 0.98rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 18px 0 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    thead th {
+      background: var(--bg-tint);
+      color: var(--navy-dark);
+      font-weight: 700;
+      text-align: right;
+      padding: 10px 12px;
+      border-bottom: 2px solid #cbd5e1;
+      white-space: nowrap;
+    }
+
+    thead th:first-child, tbody td:first-child { text-align: left; }
+
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    tbody tr:nth-child(even) { background: #f8fafc; }
+    tbody tr.highlight { background: #edf7f1; font-weight: 600; }
+    tbody tr:last-child td { border-bottom: none; }
+
+    pre {
+      background: #0f172a;
+      color: #e2e8f0;
+      border-radius: 8px;
+      padding: 16px 18px;
+      overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86rem;
+      line-height: 1.55;
+      margin: 12px 0;
+    }
+
+    .bib-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .copy-btn {
+      background: var(--bg-tint);
+      color: var(--navy);
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 5px 12px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover { background: #e2e8f0; }
+
+    footer {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      font-size: 0.88rem;
+      color: var(--slate);
+      text-align: center;
+    }
+
+    footer a { color: var(--navy); text-decoration: none; font-weight: 500; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <div class="venue-badge">IEEE ISIE 2027 &middot; Track 01: Motion Control</div>
+    <h1>Terrain-Aware SE(2) Path Planning for Heterogeneous Ground Vehicles on 3D Point Clouds</h1>
+    <div class="authors">Tolga &Ouml;zaslan &nbsp;&middot;&nbsp; M. Fatih Demirci</div>
+    <div class="affiliation">Department of Computer Engineering, Ankara Y&#305;ld&#305;r&#305;m Beyaz&#305;t University, Ankara, T&uuml;rkiye</div>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://github.com/ozaslan/terrakin">Source Code &amp; Tests (GitHub)</a>
+      <a class="btn btn-secondary" href="https://github.com/ozaslan/terrakin/tree/main/benchmarks/isie2027_4veh_r00">Benchmark Queries &amp; CSVs</a>
+      <a class="btn btn-secondary" href="#results">Quantitative Results</a>
+      <a class="btn btn-secondary" href="#citation">BibTeX</a>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section id="teaser">
+    <div class="teaser-card">
+      <img src="assets/fig1_teaser_multi_vehicle.png" alt="TerraKin multi-vehicle path planning on GOOSE Winter Speedway" />
+      <div class="caption">
+        <strong>Figure 1.</strong> Multi-vehicle path planning under <strong>TerraKin</strong> across two start&ndash;goal pairs on GOOSE Winter Speedway over the elevation-colored 3D point cloud. In both scenes, the tall Box Truck detours around low tree canopy via an outer wide-radius loop, whereas the SUV, Car, and AGV follow shorter inner corridors beneath the canopy. Gray-shaded bands show each vehicle's 3D swept-volume envelope.
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi accent">
+        <div class="kpi-val">100.0%</div>
+        <div class="kpi-label">Grid-based pose feasibility across all 159 returned TerraKin paths</div>
+      </div>
+      <div class="kpi accent">
+        <div class="kpi-val">38%&ndash;54%</div>
+        <div class="kpi-label">Mean 3D swept-volume intrusion reduction on commonly solved tasks vs. B1&ndash;B4</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">3.38&times;</div>
+        <div class="kpi-label">Median single-thread search speedup over Euclidean guidance (363.0 &rarr; 107.4 ms)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val">8,100 Trials</div>
+        <div class="kpi-label">5 multi-scan GOOSE LiDAR maps (83.15M audit points), 4 vehicle classes, 9 planners</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="abstract">
+    <h2>Abstract</h2>
+    <p>
+      Off-road navigation depends on how local terrain geometry and overhead vegetation interact with vehicle dimensions, underbody clearance, and turning radius. Existing planar binary, circular-footprint, and single-plane SE(2) planners inflate obstacles isotropically or fail to separate rocks cleared between the wheels from undercarriage and canopy contacts.
+    </p>
+    <p>
+      We present <strong>TerraKin</strong>, a deterministic Hybrid A* planner in SE(2) on a shared eight-layer point-cloud terrain map for Ackermann and skid-steer vehicles. During search, TerraKin evaluates candidate poses on demand using heading-projected pitch and roll, four-wheel support-plane underbody clearance, and overhead clearance, guided by a consistent vehicle-specific lower-bound terrain potential. We evaluate offline planning across five multi-scan GOOSE 3D LiDAR maps and four vehicle classes (AGV, Car, SUV, and Box Truck) via full-resolution 3D swept-volume audits. All sampled poses on the returned TerraKin paths satisfy grid-based feasibility. On queries solved by both TerraKin and each of four baseline adaptations, TerraKin reduces mean swept-volume intrusion by 38%&ndash;54% while accelerating median all-query search by 3.38&times; over Euclidean guidance.
+    </p>
+  </section>
+
+  <section id="method">
+    <h2>Method Overview</h2>
+    <p>
+      TerraKin decouples map representation from vehicle-specific feasibility so an entire heterogeneous fleet plans on one shared 0.50 m eight-layer grid derived directly from raw near-ground 3D LiDAR coordinates (elevation, surface normal, slope, roughness, step height, overhead clearance, surface roughness regime, and upright obstacle occupancy). Rather than precomputing 3D orientation lookup tables, candidate poses are screened lazily in two stages during Hybrid A* expansion, while a continuous four-triangle lower-bound terrain potential on a cos(&pi;/8)-scaled corner graph guides search and rejects disconnected tasks at zero expansions.
+    </p>
+
+    <div class="fig-two-col">
+      <div class="figure-card">
+        <h3>Geometric Footprint &amp; Clearance Model</h3>
+        <img src="assets/fig2_geometric_model.png" alt="TerraKin oriented footprint and underbody/canopy clearance model" />
+        <div class="caption">
+          <strong>Figure 2.</strong> (a) Oriented rectangular checkpoint grid resolving narrow corridors blocked by circular halos. (b) Coupled four-wheel support-plane underbody clearance and overhead canopy clearance under longitudinal pitch.
+        </div>
+      </div>
+      <div class="figure-card">
+        <h3>Lazy Two-Stage SE(2) Evaluation Cascade</h3>
+        <img src="assets/fig3_evaluation_cascade.png" alt="TerraKin lazy two-stage SE(2) pose evaluation cascade" />
+        <div class="caption">
+          <strong>Figure 3.</strong> Constant-time nine-point boundary screening (Stage 1) filters obstacles and low canopy before evaluating the full oriented grid, directional pitch/roll limits, and four-wheel underbody clearance (Stage 2).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results">
+    <h2>Experimental Results</h2>
+    <p>
+      Four controlled baseline adaptations (B1 Binary EDT, B2 Fixed-Radius Isotropic, B3 Vehicle-Scaled Isotropic, B4 Single-Plane SE(2)) and four ablations (A1&ndash;A4) run inside the identical Hybrid A* engine over the shared terrain map, primitives, and node budget. Full-resolution 3D swept-volume audits evaluate every returned trajectory against ungridded 0.08 m point clouds.
+    </p>
+
+    <div class="teaser-card" style="margin: 18px 0 22px;">
+      <img src="assets/fig4_3d_audit_synthesis.png" alt="TerraKin 3D swept-volume audits and quantitative synthesis" />
+      <div class="caption">
+        <strong>Figure 4.</strong> (a) Box Truck 3D audit on Winter Speedway contrasting canopy intrusion under B1 against clean clearance under TerraKin. (b) SUV 3D audit on Gravel Forest contrasting embankment intrusion under B1 against TerraKin's feasible outer turn. (c) Reachability scaling across geodesic distance tiers D<sub>1</sub>&ndash;D<sub>3</sub>. (d) Median isolated single-thread latency versus geometric safe-success rate (SSR).
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Baseline Comparison (Paired Common-Solved)</th>
+            <th>Common Tasks</th>
+            <th>Baseline HitVol (m&sup3;)</th>
+            <th>TerraKin HitVol (m&sup3;)</th>
+            <th>Intrusion Reduction</th>
+            <th>Baseline-Only Feas (%)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>B1 Binary EDT</td>
+            <td>159</td>
+            <td>0.1958</td>
+            <td>0.0902</td>
+            <td><strong>&minus;53.9% (2.17&times;)</strong></td>
+            <td>44.9% (256 tasks)</td>
+          </tr>
+          <tr>
+            <td>B2 Fixed-Radius Isotropic</td>
+            <td>143</td>
+            <td>0.1743</td>
+            <td>0.0941</td>
+            <td><strong>&minus;46.0% (1.85&times;)</strong></td>
+            <td>46.6% (59 tasks)</td>
+          </tr>
+          <tr>
+            <td>B3 Vehicle-Scaled Isotropic</td>
+            <td>155</td>
+            <td>0.1354</td>
+            <td>0.0838</td>
+            <td><strong>&minus;38.1% (1.62&times;)</strong></td>
+            <td>64.2% (35 tasks)</td>
+          </tr>
+          <tr>
+            <td>B4 Single-Plane SE(2)</td>
+            <td>153</td>
+            <td>0.1303</td>
+            <td>0.0811</td>
+            <td><strong>&minus;37.7% (1.61&times;)</strong></td>
+            <td>53.0% (16 tasks)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Vehicle Class (TerraKin)</th>
+            <th>SG Valid</th>
+            <th>Solved</th>
+            <th>SR (%)</th>
+            <th>SR | SG (%)</th>
+            <th>SSR (%)</th>
+            <th>Feas (%)</th>
+            <th>Mean HitVol (m&sup3;)</th>
+            <th>Solved 1T (ms)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>AGV (Skid-Steer, 1.15&times;0.80&times;0.65 m)</td>
+            <td>225</td>
+            <td>44</td>
+            <td>19.56</td>
+            <td>19.56</td>
+            <td>10.22</td>
+            <td>100.00</td>
+            <td>0.0396</td>
+            <td>313.4</td>
+          </tr>
+          <tr>
+            <td>Car (Ackermann, 4.55&times;1.85&times;1.48 m)</td>
+            <td>214</td>
+            <td>38</td>
+            <td>16.89</td>
+            <td>17.76</td>
+            <td>5.78</td>
+            <td>100.00</td>
+            <td>0.1862</td>
+            <td>504.1</td>
+          </tr>
+          <tr class="highlight">
+            <td>SUV (Ackermann, 4.78&times;1.92&times;1.88 m)</td>
+            <td>222</td>
+            <td>49</td>
+            <td>21.78</td>
+            <td>22.07</td>
+            <td>7.56</td>
+            <td>100.00</td>
+            <td>0.0724</td>
+            <td>287.3</td>
+          </tr>
+          <tr>
+            <td>Box Truck (Ackermann, 9.20&times;2.55&times;3.65 m)</td>
+            <td>120</td>
+            <td>28</td>
+            <td>12.44</td>
+            <td>23.33</td>
+            <td>3.56</td>
+            <td>100.00</td>
+            <td>0.0707</td>
+            <td>540.8</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">
+      Across 222 shared endpoint-valid queries between AGV and SUV, 36 are solved by both, 8 exclusively by the AGV (narrow wooded gaps with in-place turns), and 13 exclusively by the SUV (rutted off-road tracks requiring higher ground clearance and attitude bounds), confirming bidirectional non-nested reachability.
+    </p>
+  </section>
+
+  <section id="reproduce">
+    <h2>Build, Unit Tests, and Verification</h2>
+    <p>
+      The C++17 codebase builds cleanly with CMake, Eigen3, yaml-cpp, and GoogleTest (plus optional Qt5/OpenGL for the interactive Point Cloud Studio) and ships with 52 CTest targets (51 core GoogleTest cases plus the offscreen studio suite) and a pure-Python verification script reproducing all paper tables directly from the archived CSV records.
+    </p>
+    <pre><code>git clone https://github.com/ozaslan/terrakin.git
+cd terrakin
+cmake -S code -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j$(nproc)
+ctest --test-dir build --output-on-failure
+
+# Reproduce Table III, Table IV, paired HitVol reductions, and latency speedups
+python3 benchmarks/verify_paper_tables.py</code></pre>
+  </section>
+
+  <section id="citation">
+    <div class="bib-header">
+      <h2 style="margin-bottom:0;">Citation &amp; Funding</h2>
+      <button class="copy-btn" id="copyBibBtn" type="button">Copy BibTeX</button>
+    </div>
+    <pre id="bibtexBlock">@inproceedings{ozaslan2027terrakin,
+  author    = {\"{O}zaslan, Tolga and Demirci, M. Fatih},
+  title     = {Terrain-Aware {SE(2)} Path Planning for Heterogeneous Ground Vehicles on {3D} Point Clouds},
+  booktitle = {Proc. IEEE International Symposium on Industrial Electronics (ISIE)},
+  year      = {2027},
+  note      = {Submitted}
+}</pre>
+    <p style="margin-top: 14px; font-size: 0.94rem; color: var(--slate);">
+      <strong>Funding Acknowledgment:</strong> This study was funded by Scientific Research Projects Coordination Unit of Ankara Y&#305;ld&#305;r&#305;m Beyaz&#305;t University. Project number: <strong>FBG-2023-2497</strong>.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    TerraKin &middot; Department of Computer Engineering, Ankara Y&#305;ld&#305;r&#305;m Beyaz&#305;t University &middot;
+    <a href="https://github.com/ozaslan/terrakin">GitHub Repository</a> &middot;
+    <a href="https://github.com/ozaslan/terrakin/blob/main/LICENSE">MIT License</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("copyBibBtn").addEventListener("click", function () {
+    const text = document.getElementById("bibtexBlock").textContent;
+    navigator.clipboard.writeText(text).then(() => {
+      const btn = document.getElementById("copyBibBtn");
+      btn.textContent = "Copied!";
+      setTimeout(() => { btn.textContent = "Copy BibTeX"; }, 1800);
+    });
+  });
+</script>
+
+</body>
+</html>

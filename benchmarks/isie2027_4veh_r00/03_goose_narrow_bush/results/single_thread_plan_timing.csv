@@ -1,0 +1,541 @@
+run_id,map_name,recipe_id,planner_id,query_id,tier,vehicle,plan_success,expanded_nodes,effective_max_expansions,single_thread_plan_ms,us_per_expansion,ref_match
+goose_narrow_bush__R00_nominal__TerraKin__Q01__AGV,goose_narrow_bush,R00_nominal,TerraKin,1,medium,AGV,1,1524,62104,34.857,22.872,1
+goose_narrow_bush__R00_nominal__TerraKin__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,1,medium,Passenger Car,0,7139,62104,109.075,15.279,1
+goose_narrow_bush__R00_nominal__TerraKin__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,1,medium,4x4 SUV,1,1134,62104,54.314,47.896,1
+goose_narrow_bush__R00_nominal__TerraKin__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,1,medium,Rigid Box Truck,0,0,62104,2.440,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q02__AGV,goose_narrow_bush,R00_nominal,TerraKin,2,medium,AGV,0,68770,76914,521.846,7.588,1
+goose_narrow_bush__R00_nominal__TerraKin__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,2,medium,Passenger Car,0,2456,76914,41.874,17.050,1
+goose_narrow_bush__R00_nominal__TerraKin__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,2,medium,4x4 SUV,0,3587,76914,59.878,16.693,1
+goose_narrow_bush__R00_nominal__TerraKin__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,2,medium,Rigid Box Truck,0,0,76914,2.247,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q03__AGV,goose_narrow_bush,R00_nominal,TerraKin,3,medium,AGV,0,76922,76922,656.638,8.536,1
+goose_narrow_bush__R00_nominal__TerraKin__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,3,medium,Passenger Car,0,12,76922,7.495,624.610,1
+goose_narrow_bush__R00_nominal__TerraKin__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,3,medium,4x4 SUV,0,58,76922,12.105,208.710,1
+goose_narrow_bush__R00_nominal__TerraKin__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,3,medium,Rigid Box Truck,0,0,76922,2.300,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q04__AGV,goose_narrow_bush,R00_nominal,TerraKin,4,medium,AGV,0,42504,79097,313.490,7.376,1
+goose_narrow_bush__R00_nominal__TerraKin__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,4,medium,Passenger Car,0,1165,79097,25.699,22.059,1
+goose_narrow_bush__R00_nominal__TerraKin__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,4,medium,4x4 SUV,0,983,79097,26.387,26.843,1
+goose_narrow_bush__R00_nominal__TerraKin__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,4,medium,Rigid Box Truck,0,0,79097,2.161,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q05__AGV,goose_narrow_bush,R00_nominal,TerraKin,5,medium,AGV,0,68755,68755,573.637,8.343,1
+goose_narrow_bush__R00_nominal__TerraKin__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,5,medium,Passenger Car,0,1,68755,7.264,7263.863,1
+goose_narrow_bush__R00_nominal__TerraKin__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,5,medium,4x4 SUV,0,2,68755,11.053,5526.297,1
+goose_narrow_bush__R00_nominal__TerraKin__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,5,medium,Rigid Box Truck,0,0,68755,2.309,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q16__AGV,goose_narrow_bush,R00_nominal,TerraKin,16,far,AGV,0,0,95901,7.362,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,16,far,Passenger Car,0,0,95901,3.834,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,16,far,4x4 SUV,0,13754,95901,217.869,15.840,1
+goose_narrow_bush__R00_nominal__TerraKin__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,16,far,Rigid Box Truck,0,0,95901,2.200,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q17__AGV,goose_narrow_bush,R00_nominal,TerraKin,17,far,AGV,0,0,111718,7.542,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,17,far,Passenger Car,0,0,111718,3.950,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,17,far,4x4 SUV,0,13751,111718,217.991,15.853,1
+goose_narrow_bush__R00_nominal__TerraKin__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,17,far,Rigid Box Truck,0,0,111718,2.200,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q18__AGV,goose_narrow_bush,R00_nominal,TerraKin,18,far,AGV,0,0,110898,7.328,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,18,far,Passenger Car,0,0,110898,3.875,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,18,far,4x4 SUV,0,13844,110898,224.574,16.222,1
+goose_narrow_bush__R00_nominal__TerraKin__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,18,far,Rigid Box Truck,0,0,110898,2.482,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q19__AGV,goose_narrow_bush,R00_nominal,TerraKin,19,far,AGV,0,42589,87159,312.853,7.346,1
+goose_narrow_bush__R00_nominal__TerraKin__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,19,far,Passenger Car,0,1291,87159,28.366,21.972,1
+goose_narrow_bush__R00_nominal__TerraKin__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,19,far,4x4 SUV,0,1025,87159,25.440,24.819,1
+goose_narrow_bush__R00_nominal__TerraKin__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,19,far,Rigid Box Truck,0,0,87159,2.695,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q20__AGV,goose_narrow_bush,R00_nominal,TerraKin,20,far,AGV,0,96430,96430,821.670,8.521,1
+goose_narrow_bush__R00_nominal__TerraKin__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,20,far,Passenger Car,0,1,96430,7.231,7230.618,1
+goose_narrow_bush__R00_nominal__TerraKin__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,20,far,4x4 SUV,0,6736,96430,132.172,19.622,1
+goose_narrow_bush__R00_nominal__TerraKin__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,20,far,Rigid Box Truck,0,0,96430,2.271,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q31__AGV,goose_narrow_bush,R00_nominal,TerraKin,31,very_far,AGV,0,0,128963,2.910,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,31,very_far,Passenger Car,0,0,128963,2.912,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,31,very_far,4x4 SUV,0,5448,128963,104.790,19.235,1
+goose_narrow_bush__R00_nominal__TerraKin__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,31,very_far,Rigid Box Truck,0,0,128963,2.409,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q32__AGV,goose_narrow_bush,R00_nominal,TerraKin,32,very_far,AGV,0,0,143431,7.598,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,32,very_far,Passenger Car,0,0,143431,3.974,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,32,very_far,4x4 SUV,0,13859,143431,224.594,16.206,1
+goose_narrow_bush__R00_nominal__TerraKin__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,32,very_far,Rigid Box Truck,0,0,143431,2.222,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q33__AGV,goose_narrow_bush,R00_nominal,TerraKin,33,very_far,AGV,0,0,150000,2.794,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,33,very_far,Passenger Car,0,0,150000,2.862,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,33,very_far,4x4 SUV,0,38242,150000,748.074,19.562,1
+goose_narrow_bush__R00_nominal__TerraKin__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,33,very_far,Rigid Box Truck,0,0,150000,2.311,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q34__AGV,goose_narrow_bush,R00_nominal,TerraKin,34,very_far,AGV,0,0,126254,7.568,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,34,very_far,Passenger Car,0,0,126254,4.025,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,34,very_far,4x4 SUV,0,13752,126254,218.016,15.853,1
+goose_narrow_bush__R00_nominal__TerraKin__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,34,very_far,Rigid Box Truck,0,0,126254,2.152,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q35__AGV,goose_narrow_bush,R00_nominal,TerraKin,35,very_far,AGV,0,0,150000,7.779,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,TerraKin,35,very_far,Passenger Car,0,0,150000,4.209,0.000,1
+goose_narrow_bush__R00_nominal__TerraKin__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,TerraKin,35,very_far,4x4 SUV,0,13747,150000,218.270,15.878,1
+goose_narrow_bush__R00_nominal__TerraKin__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,TerraKin,35,very_far,Rigid Box Truck,0,0,150000,2.219,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q01__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,1,medium,AGV,1,1303,62104,9.035,6.934,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,1,medium,Passenger Car,1,1537,62104,7.462,4.855,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,1,medium,4x4 SUV,1,2212,62104,9.700,4.385,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,1,medium,Rigid Box Truck,1,506,62104,4.028,7.961,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q02__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,2,medium,AGV,1,38088,76914,120.563,3.165,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,2,medium,Passenger Car,1,56720,76914,170.920,3.013,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,2,medium,4x4 SUV,1,47266,76914,140.486,2.972,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,2,medium,Rigid Box Truck,0,0,76914,2.263,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q03__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,3,medium,AGV,1,65535,76922,188.986,2.884,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,3,medium,Passenger Car,0,0,76922,2.531,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,3,medium,4x4 SUV,0,0,76922,2.598,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,3,medium,Rigid Box Truck,0,0,76922,2.273,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q04__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,4,medium,AGV,1,70242,79097,218.500,3.111,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,4,medium,Passenger Car,0,0,79097,2.288,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,4,medium,4x4 SUV,0,0,79097,2.202,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,4,medium,Rigid Box Truck,0,0,79097,2.258,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q05__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,5,medium,AGV,1,10640,68755,39.605,3.722,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,5,medium,Passenger Car,0,0,68755,2.498,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,5,medium,4x4 SUV,0,0,68755,2.622,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,5,medium,Rigid Box Truck,0,0,68755,2.272,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q16__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,16,far,AGV,1,92900,95901,266.024,2.864,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,16,far,Passenger Car,0,0,95901,2.975,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,16,far,4x4 SUV,0,0,95901,2.966,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,16,far,Rigid Box Truck,0,0,95901,2.520,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q17__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,17,far,AGV,0,111718,111718,346.751,3.104,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,17,far,Passenger Car,0,0,111718,3.042,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,17,far,4x4 SUV,0,0,111718,3.065,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,17,far,Rigid Box Truck,0,0,111718,2.242,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q18__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,18,far,AGV,0,110898,110898,338.486,3.052,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,18,far,Passenger Car,0,0,110898,3.037,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,18,far,4x4 SUV,0,0,110898,2.956,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,18,far,Rigid Box Truck,0,0,110898,2.469,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q19__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,19,far,AGV,1,50166,87159,152.152,3.033,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,19,far,Passenger Car,0,0,87159,2.598,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,19,far,4x4 SUV,0,0,87159,2.639,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,19,far,Rigid Box Truck,0,0,87159,2.379,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q20__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,20,far,AGV,0,96430,96430,333.342,3.457,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,20,far,Passenger Car,0,0,96430,2.552,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,20,far,4x4 SUV,0,0,96430,2.544,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,20,far,Rigid Box Truck,0,0,96430,2.257,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q31__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,31,very_far,AGV,1,104389,128963,350.061,3.353,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,31,very_far,Passenger Car,0,0,128963,2.478,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,31,very_far,4x4 SUV,0,0,128963,2.467,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,31,very_far,Rigid Box Truck,0,0,128963,2.308,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q32__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,32,very_far,AGV,0,143431,143431,440.519,3.071,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,32,very_far,Passenger Car,0,0,143431,3.024,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,32,very_far,4x4 SUV,0,0,143431,3.007,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,32,very_far,Rigid Box Truck,0,0,143431,2.420,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q33__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,33,very_far,AGV,0,150000,150000,530.863,3.539,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,33,very_far,Passenger Car,0,0,150000,2.445,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,33,very_far,4x4 SUV,0,0,150000,2.450,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,33,very_far,Rigid Box Truck,0,0,150000,2.256,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q34__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,34,very_far,AGV,1,112288,126254,329.787,2.937,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,34,very_far,Passenger Car,0,0,126254,2.969,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,34,very_far,4x4 SUV,0,0,126254,3.063,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,34,very_far,Rigid Box Truck,0,0,126254,2.414,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q35__AGV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,35,very_far,AGV,0,150000,150000,466.152,3.108,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,35,very_far,Passenger Car,0,0,150000,2.954,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,35,very_far,4x4 SUV,0,0,150000,2.919,0.000,1
+goose_narrow_bush__R00_nominal__B1_Binary_VehicleEDT__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B1_Binary_VehicleEDT,35,very_far,Rigid Box Truck,0,0,150000,2.561,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q01__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,1,medium,AGV,1,6084,62104,22.141,3.639,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,1,medium,Passenger Car,1,1638,62104,8.873,5.417,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,1,medium,4x4 SUV,1,1880,62104,9.862,5.246,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,1,medium,Rigid Box Truck,1,542,62104,4.630,8.543,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q02__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,2,medium,AGV,0,0,76914,2.202,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,2,medium,Passenger Car,0,0,76914,2.297,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,2,medium,4x4 SUV,0,0,76914,2.164,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,2,medium,Rigid Box Truck,0,0,76914,2.209,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q03__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,3,medium,AGV,0,0,76922,2.207,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,3,medium,Passenger Car,0,0,76922,2.283,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,3,medium,4x4 SUV,0,0,76922,2.271,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,3,medium,Rigid Box Truck,0,0,76922,2.242,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q04__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,4,medium,AGV,0,0,79097,2.205,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,4,medium,Passenger Car,0,0,79097,2.279,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,4,medium,4x4 SUV,0,0,79097,2.225,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,4,medium,Rigid Box Truck,0,0,79097,2.197,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q05__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,5,medium,AGV,0,0,68755,2.223,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,5,medium,Passenger Car,0,0,68755,2.285,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,5,medium,4x4 SUV,0,0,68755,2.187,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,5,medium,Rigid Box Truck,0,0,68755,2.206,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q16__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,16,far,AGV,0,0,95901,2.427,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,16,far,Passenger Car,0,0,95901,2.494,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,16,far,4x4 SUV,0,0,95901,2.470,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,16,far,Rigid Box Truck,0,0,95901,2.471,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q17__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,17,far,AGV,0,0,111718,2.253,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,17,far,Passenger Car,0,0,111718,2.226,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,17,far,4x4 SUV,0,0,111718,2.259,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,17,far,Rigid Box Truck,0,0,111718,2.200,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q18__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,18,far,AGV,0,0,110898,2.442,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,18,far,Passenger Car,0,0,110898,2.432,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,18,far,4x4 SUV,0,0,110898,2.398,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,18,far,Rigid Box Truck,0,0,110898,2.520,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q19__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,19,far,AGV,0,0,87159,2.309,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,19,far,Passenger Car,0,0,87159,2.345,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,19,far,4x4 SUV,0,0,87159,2.360,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,19,far,Rigid Box Truck,0,0,87159,2.397,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q20__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,20,far,AGV,0,0,96430,2.277,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,20,far,Passenger Car,0,0,96430,2.239,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,20,far,4x4 SUV,0,0,96430,2.185,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,20,far,Rigid Box Truck,0,0,96430,2.248,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q31__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,31,very_far,AGV,0,0,128963,2.346,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,31,very_far,Passenger Car,0,0,128963,2.326,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,31,very_far,4x4 SUV,0,0,128963,2.334,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,31,very_far,Rigid Box Truck,0,0,128963,2.361,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q32__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,32,very_far,AGV,0,0,143431,2.482,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,32,very_far,Passenger Car,0,0,143431,2.510,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,32,very_far,4x4 SUV,0,0,143431,2.484,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,32,very_far,Rigid Box Truck,0,0,143431,2.515,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q33__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,33,very_far,AGV,0,0,150000,2.305,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,33,very_far,Passenger Car,0,0,150000,2.267,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,33,very_far,4x4 SUV,0,0,150000,2.281,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,33,very_far,Rigid Box Truck,0,0,150000,2.240,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q34__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,34,very_far,AGV,0,0,126254,2.472,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,34,very_far,Passenger Car,0,0,126254,2.489,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,34,very_far,4x4 SUV,0,0,126254,2.456,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,34,very_far,Rigid Box Truck,0,0,126254,2.484,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q35__AGV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,35,very_far,AGV,0,0,150000,2.274,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,35,very_far,Passenger Car,0,0,150000,2.277,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,35,very_far,4x4 SUV,0,0,150000,2.327,0.000,1
+goose_narrow_bush__R00_nominal__B2_Iso_FixedHalo__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B2_Iso_FixedHalo,35,very_far,Rigid Box Truck,0,0,150000,2.235,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q01__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,1,medium,AGV,1,1811,62104,8.889,4.908,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,1,medium,Passenger Car,1,1035,62104,6.169,5.961,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,1,medium,4x4 SUV,1,2012,62104,9.608,4.775,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,1,medium,Rigid Box Truck,1,11316,62104,36.158,3.195,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q02__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,2,medium,AGV,0,76914,76914,223.790,2.910,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,2,medium,Passenger Car,0,0,76914,2.313,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,2,medium,4x4 SUV,0,0,76914,2.329,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,2,medium,Rigid Box Truck,0,0,76914,2.229,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q03__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,3,medium,AGV,0,0,76922,3.293,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,3,medium,Passenger Car,0,0,76922,2.307,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,3,medium,4x4 SUV,0,0,76922,2.377,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,3,medium,Rigid Box Truck,0,0,76922,2.240,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q04__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,4,medium,AGV,0,0,79097,2.365,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,4,medium,Passenger Car,0,0,79097,2.267,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,4,medium,4x4 SUV,0,0,79097,2.222,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,4,medium,Rigid Box Truck,0,0,79097,2.188,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q05__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,5,medium,AGV,0,68755,68755,214.030,3.113,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,5,medium,Passenger Car,0,0,68755,2.273,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,5,medium,4x4 SUV,0,0,68755,2.379,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,5,medium,Rigid Box Truck,0,0,68755,2.241,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q16__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,16,far,AGV,0,0,95901,2.676,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,16,far,Passenger Car,0,0,95901,2.256,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,16,far,4x4 SUV,0,0,95901,2.510,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,16,far,Rigid Box Truck,0,0,95901,2.216,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q17__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,17,far,AGV,0,0,111718,2.714,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,17,far,Passenger Car,0,0,111718,2.275,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,17,far,4x4 SUV,0,0,111718,2.551,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,17,far,Rigid Box Truck,0,0,111718,2.191,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q18__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,18,far,AGV,0,0,110898,2.723,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,18,far,Passenger Car,0,0,110898,2.236,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,18,far,4x4 SUV,0,0,110898,2.546,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,18,far,Rigid Box Truck,0,0,110898,2.208,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q19__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,19,far,AGV,0,0,87159,2.911,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,19,far,Passenger Car,0,0,87159,2.201,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,19,far,4x4 SUV,0,0,87159,2.652,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,19,far,Rigid Box Truck,0,0,87159,2.239,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q20__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,20,far,AGV,0,0,96430,3.271,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,20,far,Passenger Car,0,0,96430,2.245,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,20,far,4x4 SUV,0,0,96430,2.385,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,20,far,Rigid Box Truck,0,0,96430,2.242,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q31__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,31,very_far,AGV,0,0,128963,2.653,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,31,very_far,Passenger Car,0,0,128963,2.341,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,31,very_far,4x4 SUV,0,0,128963,2.572,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,31,very_far,Rigid Box Truck,0,0,128963,2.269,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q32__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,32,very_far,AGV,0,0,143431,2.693,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,32,very_far,Passenger Car,0,0,143431,2.280,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,32,very_far,4x4 SUV,0,0,143431,2.632,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,32,very_far,Rigid Box Truck,0,0,143431,2.234,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q33__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,33,very_far,AGV,0,0,150000,2.656,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,33,very_far,Passenger Car,0,0,150000,2.301,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,33,very_far,4x4 SUV,0,0,150000,2.452,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,33,very_far,Rigid Box Truck,0,0,150000,2.302,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q34__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,34,very_far,AGV,0,0,126254,2.652,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,34,very_far,Passenger Car,0,0,126254,2.403,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,34,very_far,4x4 SUV,0,0,126254,2.578,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,34,very_far,Rigid Box Truck,0,0,126254,2.261,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q35__AGV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,35,very_far,AGV,0,0,150000,2.288,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,35,very_far,Passenger Car,0,0,150000,2.230,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,35,very_far,4x4 SUV,0,0,150000,2.274,0.000,1
+goose_narrow_bush__R00_nominal__B3_Iso_VehicleScaled__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B3_Iso_VehicleScaled,35,very_far,Rigid Box Truck,0,0,150000,2.235,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q01__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,1,medium,AGV,1,1264,62104,21.242,16.805,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,1,medium,Passenger Car,1,779,62104,37.400,48.011,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,1,medium,4x4 SUV,1,1539,62104,60.191,39.110,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,1,medium,Rigid Box Truck,0,0,62104,2.682,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q02__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,2,medium,AGV,0,76914,76914,393.976,5.122,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,2,medium,Passenger Car,0,8752,76914,118.974,13.594,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,2,medium,4x4 SUV,0,12439,76914,170.526,13.709,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,2,medium,Rigid Box Truck,0,0,76914,3.218,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q03__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,3,medium,AGV,0,76922,76922,380.492,4.946,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,3,medium,Passenger Car,0,5136,76922,76.921,14.977,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,3,medium,4x4 SUV,0,3044,76922,50.989,16.751,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,3,medium,Rigid Box Truck,0,0,76922,3.308,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q04__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,4,medium,AGV,0,79097,79097,377.111,4.768,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,4,medium,Passenger Car,0,7302,79097,98.279,13.459,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,4,medium,4x4 SUV,0,7010,79097,98.227,14.012,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,4,medium,Rigid Box Truck,0,0,79097,3.091,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q05__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,5,medium,AGV,0,68755,68755,352.784,5.131,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,5,medium,Passenger Car,0,5637,68755,81.829,14.516,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,5,medium,4x4 SUV,0,1803,68755,34.978,19.400,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,5,medium,Rigid Box Truck,0,0,68755,3.239,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q16__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,16,far,AGV,0,95901,95901,448.732,4.679,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,16,far,Passenger Car,0,33721,95901,432.032,12.812,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,16,far,4x4 SUV,0,25726,95901,323.184,12.563,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,16,far,Rigid Box Truck,0,0,95901,3.490,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q17__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,17,far,AGV,0,111718,111718,514.141,4.602,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,17,far,Passenger Car,0,33721,111718,432.724,12.832,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,17,far,4x4 SUV,0,25726,111718,323.113,12.560,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,17,far,Rigid Box Truck,0,0,111718,3.609,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q18__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,18,far,AGV,0,110898,110898,553.722,4.993,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,18,far,Passenger Car,0,33884,110898,442.992,13.074,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,18,far,4x4 SUV,0,25966,110898,331.417,12.764,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,18,far,Rigid Box Truck,0,0,110898,3.600,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q19__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,19,far,AGV,0,87159,87159,427.901,4.909,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,19,far,Passenger Car,0,7439,87159,100.369,13.492,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,19,far,4x4 SUV,0,7171,87159,97.250,13.562,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,19,far,Rigid Box Truck,0,0,87159,2.847,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q20__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,20,far,AGV,0,96430,96430,535.499,5.553,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,20,far,Passenger Car,0,7006,96430,104.829,14.963,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,20,far,4x4 SUV,0,24012,96430,350.605,14.601,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,20,far,Rigid Box Truck,0,0,96430,3.241,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q31__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,31,very_far,AGV,0,75605,128963,388.236,5.135,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,31,very_far,Passenger Car,0,973,128963,22.329,22.948,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,31,very_far,4x4 SUV,0,13459,128963,195.218,14.505,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,31,very_far,Rigid Box Truck,0,0,128963,2.717,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q32__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,32,very_far,AGV,0,143431,143431,700.813,4.886,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,32,very_far,Passenger Car,0,33885,143431,445.218,13.139,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,32,very_far,4x4 SUV,0,25938,143431,331.430,12.778,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,32,very_far,Rigid Box Truck,0,0,143431,3.643,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q33__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,33,very_far,AGV,0,150000,150000,851.732,5.678,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,33,very_far,Passenger Car,0,10164,150000,145.371,14.302,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,33,very_far,4x4 SUV,0,72125,150000,1090.820,15.124,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,33,very_far,Rigid Box Truck,0,0,150000,2.553,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q34__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,34,very_far,AGV,0,126254,126254,580.248,4.596,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,34,very_far,Passenger Car,0,33721,126254,433.398,12.852,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,34,very_far,4x4 SUV,0,25727,126254,323.332,12.568,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,34,very_far,Rigid Box Truck,0,0,126254,3.590,0.000,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q35__AGV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,35,very_far,AGV,0,150000,150000,694.881,4.633,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,35,very_far,Passenger Car,0,33722,150000,433.064,12.842,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,35,very_far,4x4 SUV,0,25734,150000,323.091,12.555,1
+goose_narrow_bush__R00_nominal__B4_SE2_SinglePlane__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,B4_SE2_SinglePlane,35,very_far,Rigid Box Truck,0,0,150000,3.781,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q01__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,1,medium,AGV,1,1427,62104,17.536,12.289,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,1,medium,Passenger Car,0,7209,62104,61.622,8.548,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,1,medium,4x4 SUV,1,1150,62104,33.004,28.699,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,1,medium,Rigid Box Truck,0,0,62104,2.390,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q02__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,2,medium,AGV,0,68844,76914,324.616,4.715,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,2,medium,Passenger Car,0,2691,76914,30.339,11.274,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,2,medium,4x4 SUV,0,4473,76914,48.517,10.847,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,2,medium,Rigid Box Truck,0,0,76914,2.296,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q03__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,3,medium,AGV,0,76922,76922,390.898,5.082,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,3,medium,Passenger Car,0,12,76922,7.288,607.312,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,3,medium,4x4 SUV,0,58,76922,11.900,205.177,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,3,medium,Rigid Box Truck,0,0,76922,2.332,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q04__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,4,medium,AGV,0,42516,79097,197.130,4.637,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,4,medium,Passenger Car,0,1207,79097,16.896,13.998,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,4,medium,4x4 SUV,0,989,79097,19.051,19.263,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,4,medium,Rigid Box Truck,0,0,79097,2.148,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q05__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,5,medium,AGV,0,68755,68755,346.233,5.036,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,5,medium,Passenger Car,0,1,68755,7.240,7240.116,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,5,medium,4x4 SUV,0,2,68755,11.316,5657.777,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,5,medium,Rigid Box Truck,0,0,68755,2.226,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q16__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,16,far,AGV,0,0,95901,7.313,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,16,far,Passenger Car,0,0,95901,3.801,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,16,far,4x4 SUV,0,13915,95901,129.159,9.282,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,16,far,Rigid Box Truck,0,0,95901,2.229,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q17__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,17,far,AGV,0,0,111718,7.409,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,17,far,Passenger Car,0,0,111718,3.930,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,17,far,4x4 SUV,0,13923,111718,131.557,9.449,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,17,far,Rigid Box Truck,0,0,111718,2.213,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q18__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,18,far,AGV,0,0,110898,7.318,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,18,far,Passenger Car,0,0,110898,3.812,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,18,far,4x4 SUV,0,14023,110898,132.682,9.462,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,18,far,Rigid Box Truck,0,0,110898,2.439,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q19__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,19,far,AGV,0,42505,87159,196.603,4.625,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,19,far,Passenger Car,0,1302,87159,17.627,13.538,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,19,far,4x4 SUV,0,1022,87159,18.578,18.178,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,19,far,Rigid Box Truck,0,0,87159,2.700,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q20__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,20,far,AGV,0,96430,96430,495.874,5.142,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,20,far,Passenger Car,0,1,96430,7.279,7278.530,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,20,far,4x4 SUV,0,7449,96430,83.368,11.192,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,20,far,Rigid Box Truck,0,0,96430,2.343,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q31__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,31,very_far,AGV,0,0,128963,2.890,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,31,very_far,Passenger Car,0,0,128963,2.838,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,31,very_far,4x4 SUV,0,5933,128963,69.034,11.636,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,31,very_far,Rigid Box Truck,0,0,128963,2.443,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q32__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,32,very_far,AGV,0,0,143431,7.534,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,32,very_far,Passenger Car,0,0,143431,4.017,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,32,very_far,4x4 SUV,0,14049,143431,132.358,9.421,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,32,very_far,Rigid Box Truck,0,0,143431,2.255,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q33__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,33,very_far,AGV,0,0,150000,2.775,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,33,very_far,Passenger Car,0,0,150000,2.804,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,33,very_far,4x4 SUV,0,38765,150000,379.317,9.785,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,33,very_far,Rigid Box Truck,0,0,150000,2.357,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q34__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,34,very_far,AGV,0,0,126254,7.551,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,34,very_far,Passenger Car,0,0,126254,3.950,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,34,very_far,4x4 SUV,0,13919,126254,129.753,9.322,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,34,very_far,Rigid Box Truck,0,0,126254,2.195,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q35__AGV,goose_narrow_bush,R00_nominal,A1_NoBelly,35,very_far,AGV,0,0,150000,7.755,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,A1_NoBelly,35,very_far,Passenger Car,0,0,150000,4.079,0.000,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,A1_NoBelly,35,very_far,4x4 SUV,0,13924,150000,129.499,9.300,1
+goose_narrow_bush__R00_nominal__A1_NoBelly__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A1_NoBelly,35,very_far,Rigid Box Truck,0,0,150000,2.198,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q01__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,1,medium,AGV,1,1524,62104,34.882,22.889,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,1,medium,Passenger Car,0,7139,62104,109.520,15.341,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,1,medium,4x4 SUV,1,1134,62104,55.020,48.519,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,1,medium,Rigid Box Truck,0,0,62104,2.560,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q02__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,2,medium,AGV,0,68770,76914,523.089,7.606,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,2,medium,Passenger Car,0,2456,76914,41.915,17.066,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,2,medium,4x4 SUV,0,3587,76914,60.041,16.738,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,2,medium,Rigid Box Truck,0,0,76914,3.217,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q03__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,3,medium,AGV,0,76922,76922,656.519,8.535,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,3,medium,Passenger Car,0,12,76922,7.525,627.101,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,3,medium,4x4 SUV,0,58,76922,12.248,211.171,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,3,medium,Rigid Box Truck,0,0,76922,3.244,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q04__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,4,medium,AGV,0,42504,79097,315.313,7.418,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,4,medium,Passenger Car,0,1165,79097,25.758,22.110,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,4,medium,4x4 SUV,0,983,79097,26.902,27.367,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,4,medium,Rigid Box Truck,0,0,79097,3.145,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q05__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,5,medium,AGV,0,68755,68755,578.550,8.415,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,5,medium,Passenger Car,0,1,68755,7.360,7360.247,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,5,medium,4x4 SUV,0,2,68755,11.292,5646.008,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,5,medium,Rigid Box Truck,0,0,68755,3.246,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q16__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,16,far,AGV,0,0,95901,7.378,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,16,far,Passenger Car,0,0,95901,3.813,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,16,far,4x4 SUV,0,13754,95901,218.800,15.908,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,16,far,Rigid Box Truck,0,0,95901,3.692,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q17__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,17,far,AGV,0,0,111718,7.516,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,17,far,Passenger Car,0,0,111718,4.048,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,17,far,4x4 SUV,0,13751,111718,218.848,15.915,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,17,far,Rigid Box Truck,0,0,111718,3.741,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q18__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,18,far,AGV,0,0,110898,7.330,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,18,far,Passenger Car,0,0,110898,3.765,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,18,far,4x4 SUV,0,13844,110898,225.766,16.308,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,18,far,Rigid Box Truck,0,0,110898,3.657,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q19__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,19,far,AGV,0,42589,87159,313.668,7.365,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,19,far,Passenger Car,0,1291,87159,28.532,22.100,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,19,far,4x4 SUV,0,1025,87159,25.720,25.093,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,19,far,Rigid Box Truck,0,0,87159,2.913,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q20__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,20,far,AGV,0,96430,96430,830.324,8.611,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,20,far,Passenger Car,0,1,96430,7.381,7381.340,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,20,far,4x4 SUV,0,6736,96430,132.591,19.684,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,20,far,Rigid Box Truck,0,0,96430,3.237,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q31__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,31,very_far,AGV,0,0,128963,2.881,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,31,very_far,Passenger Car,0,0,128963,2.895,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,31,very_far,4x4 SUV,0,5448,128963,105.364,19.340,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,31,very_far,Rigid Box Truck,0,0,128963,2.653,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q32__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,32,very_far,AGV,0,0,143431,7.651,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,32,very_far,Passenger Car,0,0,143431,3.998,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,32,very_far,4x4 SUV,0,13859,143431,225.708,16.286,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,32,very_far,Rigid Box Truck,0,0,143431,3.789,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q33__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,33,very_far,AGV,0,0,150000,2.777,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,33,very_far,Passenger Car,0,0,150000,2.766,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,33,very_far,4x4 SUV,0,38242,150000,752.788,19.685,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,33,very_far,Rigid Box Truck,0,0,150000,2.555,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q34__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,34,very_far,AGV,0,0,126254,7.575,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,34,very_far,Passenger Car,0,0,126254,4.123,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,34,very_far,4x4 SUV,0,13752,126254,219.361,15.951,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,34,very_far,Rigid Box Truck,0,0,126254,3.838,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q35__AGV,goose_narrow_bush,R00_nominal,A2_NoCanopy,35,very_far,AGV,0,0,150000,7.796,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,A2_NoCanopy,35,very_far,Passenger Car,0,0,150000,4.093,0.000,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,A2_NoCanopy,35,very_far,4x4 SUV,0,13747,150000,219.176,15.944,1
+goose_narrow_bush__R00_nominal__A2_NoCanopy__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A2_NoCanopy,35,very_far,Rigid Box Truck,0,0,150000,3.875,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q01__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,1,medium,AGV,1,1524,62104,33.761,22.153,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,1,medium,Passenger Car,0,7139,62104,106.995,14.987,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,1,medium,4x4 SUV,1,1134,62104,46.473,40.982,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,1,medium,Rigid Box Truck,0,0,62104,2.216,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q02__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,2,medium,AGV,0,68815,76914,509.728,7.407,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,2,medium,Passenger Car,0,2456,76914,36.209,14.743,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,2,medium,4x4 SUV,0,3587,76914,50.114,13.971,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,2,medium,Rigid Box Truck,0,0,76914,2.078,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q03__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,3,medium,AGV,0,76922,76922,619.317,8.051,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,3,medium,Passenger Car,0,12,76922,2.276,189.666,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,3,medium,4x4 SUV,0,58,76922,2.969,51.189,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,3,medium,Rigid Box Truck,0,0,76922,2.106,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q04__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,4,medium,AGV,0,42529,79097,302.986,7.124,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,4,medium,Passenger Car,0,1165,79097,20.760,17.820,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,4,medium,4x4 SUV,0,983,79097,17.705,18.011,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,4,medium,Rigid Box Truck,0,0,79097,2.152,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q05__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,5,medium,AGV,0,68755,68755,561.311,8.164,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,5,medium,Passenger Car,0,1,68755,2.094,2093.839,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,5,medium,4x4 SUV,0,2,68755,2.087,1043.567,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,5,medium,Rigid Box Truck,0,0,68755,2.060,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q16__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,16,far,AGV,0,95901,95901,704.970,7.351,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,16,far,Passenger Car,0,554,95901,11.145,20.118,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,16,far,4x4 SUV,0,13754,95901,207.994,15.122,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,16,far,Rigid Box Truck,0,0,95901,2.114,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q17__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,17,far,AGV,0,106050,111718,764.761,7.211,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,17,far,Passenger Car,0,554,111718,11.142,20.112,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,17,far,4x4 SUV,0,13751,111718,207.977,15.124,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,17,far,Rigid Box Truck,0,0,111718,2.129,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q18__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,18,far,AGV,0,106451,110898,823.073,7.732,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,18,far,Passenger Car,0,7121,110898,103.819,14.579,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,18,far,4x4 SUV,0,13844,110898,214.858,15.520,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,18,far,Rigid Box Truck,0,0,110898,2.124,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q19__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,19,far,AGV,0,42512,87159,300.786,7.075,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,19,far,Passenger Car,0,1292,87159,23.057,17.846,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,19,far,4x4 SUV,0,1025,87159,16.193,15.798,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,19,far,Rigid Box Truck,0,0,87159,2.110,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q20__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,20,far,AGV,0,96430,96430,819.666,8.500,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,20,far,Passenger Car,0,1,96430,2.153,2152.507,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,20,far,4x4 SUV,0,6736,96430,121.965,18.106,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,20,far,Rigid Box Truck,0,0,96430,2.132,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q31__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,31,very_far,AGV,0,32337,128963,260.309,8.050,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,31,very_far,Passenger Car,0,1,128963,2.086,2085.736,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,31,very_far,4x4 SUV,0,5448,128963,96.192,17.656,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,31,very_far,Rigid Box Truck,0,0,128963,2.121,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q32__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,32,very_far,AGV,0,106323,143431,821.258,7.724,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,32,very_far,Passenger Car,0,7112,143431,103.492,14.552,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,32,very_far,4x4 SUV,0,13859,143431,214.455,15.474,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,32,very_far,Rigid Box Truck,0,0,143431,2.260,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q33__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,33,very_far,AGV,0,150000,150000,1313.173,8.754,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,33,very_far,Passenger Car,0,186,150000,4.854,26.099,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,33,very_far,4x4 SUV,0,38242,150000,734.898,19.217,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,33,very_far,Rigid Box Truck,0,0,150000,2.095,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q34__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,34,very_far,AGV,0,105961,126254,762.836,7.199,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,34,very_far,Passenger Car,0,554,126254,11.092,20.021,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,34,very_far,4x4 SUV,0,13752,126254,208.087,15.131,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,34,very_far,Rigid Box Truck,0,0,126254,2.227,0.000,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q35__AGV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,35,very_far,AGV,0,105969,150000,763.913,7.209,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,35,very_far,Passenger Car,0,554,150000,11.093,20.023,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,35,very_far,4x4 SUV,0,13747,150000,208.028,15.133,1
+goose_narrow_bush__R00_nominal__A3_EuclidHeuristic__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A3_EuclidHeuristic,35,very_far,Rigid Box Truck,0,0,150000,2.199,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q01__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,1,medium,AGV,1,1524,62104,22.971,15.073,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q01__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,1,medium,Passenger Car,0,399,62104,7.757,19.442,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q01__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,1,medium,4x4 SUV,1,1134,62104,29.018,25.589,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q01__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,1,medium,Rigid Box Truck,0,0,62104,2.403,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q02__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,2,medium,AGV,0,37094,76914,240.196,6.475,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q02__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,2,medium,Passenger Car,0,9,76914,7.331,814.569,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q02__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,2,medium,4x4 SUV,0,20,76914,11.590,579.484,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q02__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,2,medium,Rigid Box Truck,0,0,76914,2.242,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q03__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,3,medium,AGV,0,75822,76922,512.667,6.761,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q03__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,3,medium,Passenger Car,0,1,76922,7.220,7219.722,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q03__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,3,medium,4x4 SUV,0,11,76922,11.390,1035.411,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q03__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,3,medium,Rigid Box Truck,0,0,76922,2.256,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q04__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,4,medium,AGV,0,23434,79097,152.593,6.512,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q04__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,4,medium,Passenger Car,0,16,79097,7.128,445.497,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q04__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,4,medium,4x4 SUV,0,21,79097,11.370,541.417,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q04__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,4,medium,Rigid Box Truck,0,0,79097,2.158,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q05__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,5,medium,AGV,0,63187,68755,412.057,6.521,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q05__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,5,medium,Passenger Car,0,1,68755,7.251,7250.733,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q05__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,5,medium,4x4 SUV,0,1,68755,11.372,11371.987,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q05__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,5,medium,Rigid Box Truck,0,0,68755,2.258,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q16__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,16,far,AGV,0,0,95901,7.077,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q16__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,16,far,Passenger Car,0,0,95901,3.758,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q16__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,16,far,4x4 SUV,0,10,95901,10.712,1071.245,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q16__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,16,far,Rigid Box Truck,0,0,95901,2.252,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q17__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,17,far,AGV,0,0,111718,7.196,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q17__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,17,far,Passenger Car,0,0,111718,4.000,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q17__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,17,far,4x4 SUV,0,10,111718,10.996,1099.560,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q17__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,17,far,Rigid Box Truck,0,0,111718,2.218,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q18__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,18,far,AGV,0,0,110898,7.014,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q18__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,18,far,Passenger Car,0,0,110898,3.758,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q18__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,18,far,4x4 SUV,0,1645,110898,33.821,20.560,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q18__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,18,far,Rigid Box Truck,0,0,110898,2.531,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q19__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,19,far,AGV,0,23058,87159,150.467,6.526,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q19__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,19,far,Passenger Car,0,21,87159,7.476,355.989,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q19__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,19,far,4x4 SUV,0,20,87159,11.390,569.500,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q19__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,19,far,Rigid Box Truck,0,0,87159,2.681,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q20__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,20,far,AGV,0,76054,96430,521.498,6.857,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q20__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,20,far,Passenger Car,0,1,96430,7.304,7303.534,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q20__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,20,far,4x4 SUV,0,71,96430,12.260,172.683,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q20__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,20,far,Rigid Box Truck,0,0,96430,2.318,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q31__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,31,very_far,AGV,0,0,128963,2.928,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q31__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,31,very_far,Passenger Car,0,0,128963,2.954,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q31__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,31,very_far,4x4 SUV,0,177,128963,13.227,74.727,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q31__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,31,very_far,Rigid Box Truck,0,0,128963,2.378,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q32__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,32,very_far,AGV,0,0,143431,7.184,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q32__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,32,very_far,Passenger Car,0,0,143431,3.976,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q32__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,32,very_far,4x4 SUV,0,1657,143431,33.949,20.488,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q32__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,32,very_far,Rigid Box Truck,0,0,143431,2.371,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q33__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,33,very_far,AGV,0,0,150000,2.855,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q33__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,33,very_far,Passenger Car,0,0,150000,2.938,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q33__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,33,very_far,4x4 SUV,0,4117,150000,82.294,19.989,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q33__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,33,very_far,Rigid Box Truck,0,0,150000,2.337,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q34__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,34,very_far,AGV,0,0,126254,7.212,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q34__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,34,very_far,Passenger Car,0,0,126254,3.941,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q34__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,34,very_far,4x4 SUV,0,10,126254,10.962,1096.187,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q34__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,34,very_far,Rigid Box Truck,0,0,126254,2.141,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q35__AGV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,35,very_far,AGV,0,0,150000,7.427,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q35__Passenger_Car,goose_narrow_bush,R00_nominal,A4_ForwardOnly,35,very_far,Passenger Car,0,0,150000,4.104,0.000,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q35__4x4_SUV,goose_narrow_bush,R00_nominal,A4_ForwardOnly,35,very_far,4x4 SUV,0,10,150000,11.301,1130.103,1
+goose_narrow_bush__R00_nominal__A4_ForwardOnly__Q35__Rigid_Box_Truck,goose_narrow_bush,R00_nominal,A4_ForwardOnly,35,very_far,Rigid Box Truck,0,0,150000,2.133,0.000,1

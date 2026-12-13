@@ -1,0 +1,541 @@
+run_id,map_name,recipe_id,planner_id,query_id,tier,vehicle,plan_success,expanded_nodes,effective_max_expansions,single_thread_plan_ms,us_per_expansion,ref_match
+mucar_campus__R00_nominal__TerraKin__Q01__AGV,mucar_campus,R00_nominal,TerraKin,1,medium,AGV,1,5048,63388,101.632,20.133,1
+mucar_campus__R00_nominal__TerraKin__Q01__Passenger_Car,mucar_campus,R00_nominal,TerraKin,1,medium,Passenger Car,1,1544,63388,93.730,60.706,1
+mucar_campus__R00_nominal__TerraKin__Q01__4x4_SUV,mucar_campus,R00_nominal,TerraKin,1,medium,4x4 SUV,1,550,63388,38.263,69.569,1
+mucar_campus__R00_nominal__TerraKin__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,1,medium,Rigid Box Truck,1,483,63388,58.603,121.332,1
+mucar_campus__R00_nominal__TerraKin__Q02__AGV,mucar_campus,R00_nominal,TerraKin,2,medium,AGV,1,2454,62758,61.648,25.121,1
+mucar_campus__R00_nominal__TerraKin__Q02__Passenger_Car,mucar_campus,R00_nominal,TerraKin,2,medium,Passenger Car,1,1820,62758,123.083,67.628,1
+mucar_campus__R00_nominal__TerraKin__Q02__4x4_SUV,mucar_campus,R00_nominal,TerraKin,2,medium,4x4 SUV,1,2771,62758,148.654,53.646,1
+mucar_campus__R00_nominal__TerraKin__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,2,medium,Rigid Box Truck,1,841,62758,105.771,125.768,1
+mucar_campus__R00_nominal__TerraKin__Q03__AGV,mucar_campus,R00_nominal,TerraKin,3,medium,AGV,1,4466,62672,93.602,20.959,1
+mucar_campus__R00_nominal__TerraKin__Q03__Passenger_Car,mucar_campus,R00_nominal,TerraKin,3,medium,Passenger Car,1,1559,62672,99.109,63.572,1
+mucar_campus__R00_nominal__TerraKin__Q03__4x4_SUV,mucar_campus,R00_nominal,TerraKin,3,medium,4x4 SUV,1,616,62672,46.770,75.926,1
+mucar_campus__R00_nominal__TerraKin__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,3,medium,Rigid Box Truck,1,527,62672,54.236,102.915,1
+mucar_campus__R00_nominal__TerraKin__Q04__AGV,mucar_campus,R00_nominal,TerraKin,4,medium,AGV,1,15052,69727,272.823,18.125,1
+mucar_campus__R00_nominal__TerraKin__Q04__Passenger_Car,mucar_campus,R00_nominal,TerraKin,4,medium,Passenger Car,1,5208,69727,332.517,63.847,1
+mucar_campus__R00_nominal__TerraKin__Q04__4x4_SUV,mucar_campus,R00_nominal,TerraKin,4,medium,4x4 SUV,1,3458,69727,224.460,64.910,1
+mucar_campus__R00_nominal__TerraKin__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,4,medium,Rigid Box Truck,1,2626,69727,302.497,115.193,1
+mucar_campus__R00_nominal__TerraKin__Q05__AGV,mucar_campus,R00_nominal,TerraKin,5,medium,AGV,1,55427,79663,816.399,14.729,1
+mucar_campus__R00_nominal__TerraKin__Q05__Passenger_Car,mucar_campus,R00_nominal,TerraKin,5,medium,Passenger Car,0,79663,79663,2162.116,27.141,1
+mucar_campus__R00_nominal__TerraKin__Q05__4x4_SUV,mucar_campus,R00_nominal,TerraKin,5,medium,4x4 SUV,0,79663,79663,2893.507,36.322,1
+mucar_campus__R00_nominal__TerraKin__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,5,medium,Rigid Box Truck,0,79663,79663,3391.805,42.577,1
+mucar_campus__R00_nominal__TerraKin__Q16__AGV,mucar_campus,R00_nominal,TerraKin,16,far,AGV,0,112694,112694,1032.678,9.164,1
+mucar_campus__R00_nominal__TerraKin__Q16__Passenger_Car,mucar_campus,R00_nominal,TerraKin,16,far,Passenger Car,0,78866,112694,2038.809,25.852,1
+mucar_campus__R00_nominal__TerraKin__Q16__4x4_SUV,mucar_campus,R00_nominal,TerraKin,16,far,4x4 SUV,0,112694,112694,3021.529,26.812,1
+mucar_campus__R00_nominal__TerraKin__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,16,far,Rigid Box Truck,0,40730,112694,1751.823,43.011,1
+mucar_campus__R00_nominal__TerraKin__Q17__AGV,mucar_campus,R00_nominal,TerraKin,17,far,AGV,0,97531,97531,843.882,8.652,1
+mucar_campus__R00_nominal__TerraKin__Q17__Passenger_Car,mucar_campus,R00_nominal,TerraKin,17,far,Passenger Car,0,15745,97531,276.165,17.540,1
+mucar_campus__R00_nominal__TerraKin__Q17__4x4_SUV,mucar_campus,R00_nominal,TerraKin,17,far,4x4 SUV,0,29545,97531,515.111,17.435,1
+mucar_campus__R00_nominal__TerraKin__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,17,far,Rigid Box Truck,0,1,97531,13.011,13011.492,1
+mucar_campus__R00_nominal__TerraKin__Q18__AGV,mucar_campus,R00_nominal,TerraKin,18,far,AGV,0,110893,110893,1280.833,11.550,1
+mucar_campus__R00_nominal__TerraKin__Q18__Passenger_Car,mucar_campus,R00_nominal,TerraKin,18,far,Passenger Car,0,110893,110893,2934.614,26.463,1
+mucar_campus__R00_nominal__TerraKin__Q18__4x4_SUV,mucar_campus,R00_nominal,TerraKin,18,far,4x4 SUV,0,110893,110893,3101.725,27.970,1
+mucar_campus__R00_nominal__TerraKin__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,18,far,Rigid Box Truck,0,110893,110893,5434.806,49.009,1
+mucar_campus__R00_nominal__TerraKin__Q19__AGV,mucar_campus,R00_nominal,TerraKin,19,far,AGV,0,110921,110921,1006.772,9.076,1
+mucar_campus__R00_nominal__TerraKin__Q19__Passenger_Car,mucar_campus,R00_nominal,TerraKin,19,far,Passenger Car,0,77180,110921,2069.640,26.816,1
+mucar_campus__R00_nominal__TerraKin__Q19__4x4_SUV,mucar_campus,R00_nominal,TerraKin,19,far,4x4 SUV,0,110921,110921,3890.558,35.075,1
+mucar_campus__R00_nominal__TerraKin__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,19,far,Rigid Box Truck,0,9,110921,12.628,1403.109,1
+mucar_campus__R00_nominal__TerraKin__Q20__AGV,mucar_campus,R00_nominal,TerraKin,20,far,AGV,0,107662,107662,1459.928,13.560,1
+mucar_campus__R00_nominal__TerraKin__Q20__Passenger_Car,mucar_campus,R00_nominal,TerraKin,20,far,Passenger Car,0,0,107662,12.716,0.000,1
+mucar_campus__R00_nominal__TerraKin__Q20__4x4_SUV,mucar_campus,R00_nominal,TerraKin,20,far,4x4 SUV,0,107662,107662,4849.482,45.044,1
+mucar_campus__R00_nominal__TerraKin__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,20,far,Rigid Box Truck,0,107662,107662,4943.973,45.921,1
+mucar_campus__R00_nominal__TerraKin__Q31__AGV,mucar_campus,R00_nominal,TerraKin,31,very_far,AGV,0,142028,142028,1650.198,11.619,1
+mucar_campus__R00_nominal__TerraKin__Q31__Passenger_Car,mucar_campus,R00_nominal,TerraKin,31,very_far,Passenger Car,0,142028,142028,3231.958,22.756,1
+mucar_campus__R00_nominal__TerraKin__Q31__4x4_SUV,mucar_campus,R00_nominal,TerraKin,31,very_far,4x4 SUV,0,142028,142028,5008.298,35.263,1
+mucar_campus__R00_nominal__TerraKin__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,31,very_far,Rigid Box Truck,0,142028,142028,5977.814,42.089,1
+mucar_campus__R00_nominal__TerraKin__Q32__AGV,mucar_campus,R00_nominal,TerraKin,32,very_far,AGV,0,120783,120783,1191.941,9.868,1
+mucar_campus__R00_nominal__TerraKin__Q32__Passenger_Car,mucar_campus,R00_nominal,TerraKin,32,very_far,Passenger Car,0,78889,120783,2097.034,26.582,1
+mucar_campus__R00_nominal__TerraKin__Q32__4x4_SUV,mucar_campus,R00_nominal,TerraKin,32,very_far,4x4 SUV,0,120783,120783,3361.067,27.827,1
+mucar_campus__R00_nominal__TerraKin__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,32,very_far,Rigid Box Truck,0,9,120783,13.380,1486.688,1
+mucar_campus__R00_nominal__TerraKin__Q33__AGV,mucar_campus,R00_nominal,TerraKin,33,very_far,AGV,0,123433,123433,1163.710,9.428,1
+mucar_campus__R00_nominal__TerraKin__Q33__Passenger_Car,mucar_campus,R00_nominal,TerraKin,33,very_far,Passenger Car,0,78804,123433,2091.961,26.546,1
+mucar_campus__R00_nominal__TerraKin__Q33__4x4_SUV,mucar_campus,R00_nominal,TerraKin,33,very_far,4x4 SUV,0,123433,123433,4117.033,33.354,1
+mucar_campus__R00_nominal__TerraKin__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,33,very_far,Rigid Box Truck,0,40619,123433,1744.615,42.951,1
+mucar_campus__R00_nominal__TerraKin__Q34__AGV,mucar_campus,R00_nominal,TerraKin,34,very_far,AGV,0,131784,131784,1549.402,11.757,1
+mucar_campus__R00_nominal__TerraKin__Q34__Passenger_Car,mucar_campus,R00_nominal,TerraKin,34,very_far,Passenger Car,0,131784,131784,3136.433,23.800,1
+mucar_campus__R00_nominal__TerraKin__Q34__4x4_SUV,mucar_campus,R00_nominal,TerraKin,34,very_far,4x4 SUV,0,131784,131784,4846.640,36.777,1
+mucar_campus__R00_nominal__TerraKin__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,34,very_far,Rigid Box Truck,0,131784,131784,5399.673,40.974,1
+mucar_campus__R00_nominal__TerraKin__Q35__AGV,mucar_campus,R00_nominal,TerraKin,35,very_far,AGV,0,144826,144826,1383.513,9.553,1
+mucar_campus__R00_nominal__TerraKin__Q35__Passenger_Car,mucar_campus,R00_nominal,TerraKin,35,very_far,Passenger Car,0,78889,144826,2092.976,26.531,1
+mucar_campus__R00_nominal__TerraKin__Q35__4x4_SUV,mucar_campus,R00_nominal,TerraKin,35,very_far,4x4 SUV,0,144826,144826,4016.793,27.735,1
+mucar_campus__R00_nominal__TerraKin__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,TerraKin,35,very_far,Rigid Box Truck,0,9,144826,13.332,1481.303,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q01__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,1,medium,AGV,1,4594,63388,29.931,6.515,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q01__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,1,medium,Passenger Car,1,232,63388,10.218,44.043,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q01__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,1,medium,4x4 SUV,1,987,63388,15.139,15.339,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,1,medium,Rigid Box Truck,1,444,63388,10.786,24.292,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q02__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,2,medium,AGV,1,1780,62758,20.539,11.539,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q02__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,2,medium,Passenger Car,1,2052,62758,16.713,8.145,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q02__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,2,medium,4x4 SUV,1,50,62758,12.039,240.773,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,2,medium,Rigid Box Truck,1,1512,62758,14.566,9.634,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q03__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,3,medium,AGV,1,152,62672,14.971,98.494,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q03__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,3,medium,Passenger Car,1,236,62672,10.803,45.776,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q03__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,3,medium,4x4 SUV,1,1140,62672,15.475,13.575,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,3,medium,Rigid Box Truck,1,51,62672,9.631,188.847,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q04__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,4,medium,AGV,1,3561,69727,26.680,7.492,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q04__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,4,medium,Passenger Car,1,3326,69727,21.022,6.321,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q04__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,4,medium,4x4 SUV,1,3024,69727,21.975,7.267,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,4,medium,Rigid Box Truck,1,527,69727,11.566,21.946,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q05__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,5,medium,AGV,1,29436,79663,127.144,4.319,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q05__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,5,medium,Passenger Car,1,24617,79663,105.841,4.299,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q05__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,5,medium,4x4 SUV,0,79663,79663,317.345,3.984,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,5,medium,Rigid Box Truck,0,79663,79663,307.526,3.860,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q16__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,16,far,AGV,0,112694,112694,415.407,3.686,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q16__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,16,far,Passenger Car,1,50560,112694,194.533,3.848,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q16__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,16,far,4x4 SUV,1,36086,112694,140.382,3.890,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,16,far,Rigid Box Truck,0,112694,112694,412.558,3.661,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q17__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,17,far,AGV,1,53555,97531,219.248,4.094,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q17__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,17,far,Passenger Car,0,97531,97531,368.980,3.783,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q17__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,17,far,4x4 SUV,1,90760,97531,343.808,3.788,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,17,far,Rigid Box Truck,0,97531,97531,322.814,3.310,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q18__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,18,far,AGV,1,60859,110893,255.224,4.194,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q18__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,18,far,Passenger Car,1,22180,110893,88.881,4.007,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q18__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,18,far,4x4 SUV,1,23754,110893,95.999,4.041,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,18,far,Rigid Box Truck,1,12872,110893,53.527,4.158,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q19__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,19,far,AGV,1,62086,110921,276.130,4.448,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q19__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,19,far,Passenger Car,1,53712,110921,231.499,4.310,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q19__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,19,far,4x4 SUV,1,53988,110921,236.468,4.380,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,19,far,Rigid Box Truck,1,68671,110921,292.694,4.262,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q20__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,20,far,AGV,1,48492,107662,207.195,4.273,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q20__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,20,far,Passenger Car,1,46055,107662,187.496,4.071,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q20__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,20,far,4x4 SUV,1,12798,107662,59.033,4.613,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,20,far,Rigid Box Truck,1,29286,107662,115.862,3.956,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q31__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,31,very_far,AGV,0,142028,142028,523.686,3.687,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q31__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,31,very_far,Passenger Car,0,142028,142028,606.636,4.271,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q31__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,31,very_far,4x4 SUV,0,142028,142028,606.714,4.272,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,31,very_far,Rigid Box Truck,0,142028,142028,569.386,4.009,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q32__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,32,very_far,AGV,0,120783,120783,429.852,3.559,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q32__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,32,very_far,Passenger Car,0,120783,120783,489.359,4.052,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q32__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,32,very_far,4x4 SUV,0,120783,120783,494.596,4.095,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,32,very_far,Rigid Box Truck,0,120783,120783,450.717,3.732,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q33__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,33,very_far,AGV,1,100844,123433,424.955,4.214,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q33__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,33,very_far,Passenger Car,1,26834,123433,110.931,4.134,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q33__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,33,very_far,4x4 SUV,1,11432,123433,53.901,4.715,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,33,very_far,Rigid Box Truck,1,41759,123433,172.987,4.143,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q34__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,34,very_far,AGV,0,131784,131784,512.820,3.891,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q34__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,34,very_far,Passenger Car,0,131784,131784,536.795,4.073,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q34__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,34,very_far,4x4 SUV,0,131784,131784,538.288,4.085,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,34,very_far,Rigid Box Truck,0,131784,131784,523.763,3.974,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q35__AGV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,35,very_far,AGV,0,144826,144826,540.818,3.734,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q35__Passenger_Car,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,35,very_far,Passenger Car,0,144826,144826,587.865,4.059,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q35__4x4_SUV,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,35,very_far,4x4 SUV,0,144826,144826,588.636,4.064,1
+mucar_campus__R00_nominal__B1_Binary_VehicleEDT__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,B1_Binary_VehicleEDT,35,very_far,Rigid Box Truck,0,144826,144826,543.999,3.756,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q01__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,1,medium,AGV,1,12664,63388,52.418,4.139,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q01__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,1,medium,Passenger Car,1,2111,63388,15.863,7.515,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q01__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,1,medium,4x4 SUV,1,1528,63388,13.139,8.599,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,1,medium,Rigid Box Truck,1,783,63388,9.936,12.690,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q02__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,2,medium,AGV,1,10406,62758,43.652,4.195,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q02__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,2,medium,Passenger Car,1,2823,62758,18.899,6.695,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q02__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,2,medium,4x4 SUV,1,3132,62758,20.238,6.462,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,2,medium,Rigid Box Truck,1,1695,62758,13.922,8.214,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q03__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,3,medium,AGV,1,12727,62672,50.121,3.938,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q03__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,3,medium,Passenger Car,1,3185,62672,19.276,6.052,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q03__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,3,medium,4x4 SUV,1,2369,62672,16.025,6.764,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,3,medium,Rigid Box Truck,1,648,62672,9.284,14.326,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q04__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,4,medium,AGV,1,65058,69727,238.226,3.662,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q04__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,4,medium,Passenger Car,1,7898,69727,37.857,4.793,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q04__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,4,medium,4x4 SUV,1,7274,69727,35.486,4.878,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,4,medium,Rigid Box Truck,1,1647,69727,13.602,8.259,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q05__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,5,medium,AGV,0,79663,79663,312.838,3.927,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q05__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,5,medium,Passenger Car,0,79663,79663,331.297,4.159,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q05__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,5,medium,4x4 SUV,0,79663,79663,324.556,4.074,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,5,medium,Rigid Box Truck,0,79663,79663,323.792,4.065,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q16__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,16,far,AGV,0,0,112694,3.984,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q16__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,16,far,Passenger Car,0,0,112694,4.189,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q16__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,16,far,4x4 SUV,0,0,112694,4.184,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,16,far,Rigid Box Truck,0,0,112694,4.166,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q17__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,17,far,AGV,0,0,97531,4.254,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q17__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,17,far,Passenger Car,0,0,97531,4.439,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q17__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,17,far,4x4 SUV,0,0,97531,4.452,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,17,far,Rigid Box Truck,0,0,97531,4.400,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q18__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,18,far,AGV,0,110893,110893,435.157,3.924,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q18__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,18,far,Passenger Car,0,110893,110893,451.170,4.069,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q18__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,18,far,4x4 SUV,0,110893,110893,451.519,4.072,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,18,far,Rigid Box Truck,1,55905,110893,225.599,4.035,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q19__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,19,far,AGV,0,110921,110921,388.779,3.505,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q19__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,19,far,Passenger Car,0,110921,110921,504.044,4.544,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q19__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,19,far,4x4 SUV,0,110921,110921,512.516,4.621,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,19,far,Rigid Box Truck,0,110921,110921,528.391,4.764,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q20__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,20,far,AGV,0,107662,107662,430.966,4.003,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q20__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,20,far,Passenger Car,0,107662,107662,463.899,4.309,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q20__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,20,far,4x4 SUV,0,107662,107662,453.137,4.209,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,20,far,Rigid Box Truck,1,87877,107662,368.486,4.193,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q31__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,31,very_far,AGV,0,0,142028,2.259,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q31__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,31,very_far,Passenger Car,0,0,142028,2.331,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q31__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,31,very_far,4x4 SUV,0,0,142028,2.349,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,31,very_far,Rigid Box Truck,0,0,142028,2.305,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q32__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,32,very_far,AGV,0,0,120783,4.152,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q32__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,32,very_far,Passenger Car,0,0,120783,4.408,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q32__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,32,very_far,4x4 SUV,0,0,120783,4.367,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,32,very_far,Rigid Box Truck,0,0,120783,4.373,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q33__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,33,very_far,AGV,0,123433,123433,446.563,3.618,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q33__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,33,very_far,Passenger Car,0,123433,123433,544.461,4.411,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q33__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,33,very_far,4x4 SUV,0,123433,123433,533.247,4.320,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,33,very_far,Rigid Box Truck,1,88257,123433,378.268,4.286,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q34__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,34,very_far,AGV,0,0,131784,6.967,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q34__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,34,very_far,Passenger Car,0,0,131784,7.128,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q34__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,34,very_far,4x4 SUV,0,0,131784,7.183,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,34,very_far,Rigid Box Truck,0,0,131784,7.171,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q35__AGV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,35,very_far,AGV,0,0,144826,4.625,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q35__Passenger_Car,mucar_campus,R00_nominal,B2_Iso_FixedHalo,35,very_far,Passenger Car,0,0,144826,4.656,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q35__4x4_SUV,mucar_campus,R00_nominal,B2_Iso_FixedHalo,35,very_far,4x4 SUV,0,0,144826,4.670,0.000,1
+mucar_campus__R00_nominal__B2_Iso_FixedHalo__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,B2_Iso_FixedHalo,35,very_far,Rigid Box Truck,0,0,144826,4.677,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q01__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,1,medium,AGV,1,4864,63388,23.309,4.792,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q01__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,1,medium,Passenger Car,1,2106,63388,11.874,5.638,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q01__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,1,medium,4x4 SUV,1,1105,63388,15.419,13.953,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,1,medium,Rigid Box Truck,1,556,63388,5.416,9.741,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q02__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,2,medium,AGV,1,3895,62758,20.251,5.199,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q02__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,2,medium,Passenger Car,1,2071,62758,11.828,5.711,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q02__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,2,medium,4x4 SUV,1,280,62758,12.604,45.013,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,2,medium,Rigid Box Truck,1,1374,62758,8.931,6.500,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q03__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,3,medium,AGV,1,4981,62672,23.046,4.627,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q03__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,3,medium,Passenger Car,1,1833,62672,10.314,5.627,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q03__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,3,medium,4x4 SUV,1,875,62672,14.791,16.904,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,3,medium,Rigid Box Truck,1,601,62672,5.471,9.103,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q04__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,4,medium,AGV,1,21110,69727,82.133,3.891,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q04__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,4,medium,Passenger Car,1,7832,69727,33.608,4.291,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q04__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,4,medium,4x4 SUV,1,4802,69727,29.738,6.193,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,4,medium,Rigid Box Truck,0,0,69727,3.183,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q05__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,5,medium,AGV,0,79663,79663,318.960,4.004,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q05__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,5,medium,Passenger Car,0,79663,79663,318.174,3.994,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q05__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,5,medium,4x4 SUV,0,79663,79663,326.441,4.098,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,5,medium,Rigid Box Truck,0,0,79663,1.722,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q16__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,16,far,AGV,0,0,112694,4.353,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q16__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,16,far,Passenger Car,0,0,112694,2.556,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q16__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,16,far,4x4 SUV,0,112694,112694,441.652,3.919,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,16,far,Rigid Box Truck,0,0,112694,1.706,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q17__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,17,far,AGV,0,97531,97531,323.245,3.314,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q17__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,17,far,Passenger Car,0,0,97531,2.719,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q17__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,17,far,4x4 SUV,1,83040,97531,327.048,3.938,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,17,far,Rigid Box Truck,0,0,97531,2.490,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q18__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,18,far,AGV,0,110893,110893,416.380,3.755,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q18__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,18,far,Passenger Car,0,0,110893,1.864,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q18__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,18,far,4x4 SUV,0,110893,110893,449.846,4.057,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,18,far,Rigid Box Truck,0,0,110893,1.755,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q19__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,19,far,AGV,0,110921,110921,379.037,3.417,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q19__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,19,far,Passenger Car,0,0,110921,1.652,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q19__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,19,far,4x4 SUV,0,110921,110921,494.565,4.459,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,19,far,Rigid Box Truck,0,0,110921,1.634,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q20__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,20,far,AGV,0,107662,107662,417.545,3.878,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q20__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,20,far,Passenger Car,1,91572,107662,354.614,3.873,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q20__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,20,far,4x4 SUV,1,82905,107662,378.540,4.566,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,20,far,Rigid Box Truck,0,107662,107662,393.392,3.654,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q31__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,31,very_far,AGV,0,0,142028,1.918,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q31__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,31,very_far,Passenger Car,0,0,142028,1.721,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q31__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,31,very_far,4x4 SUV,0,142028,142028,611.433,4.305,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,31,very_far,Rigid Box Truck,0,0,142028,1.685,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q32__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,32,very_far,AGV,0,0,120783,4.821,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q32__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,32,very_far,Passenger Car,0,0,120783,2.685,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q32__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,32,very_far,4x4 SUV,0,120783,120783,473.571,3.921,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,32,very_far,Rigid Box Truck,0,0,120783,2.405,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q33__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,33,very_far,AGV,0,123433,123433,427.498,3.463,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q33__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,33,very_far,Passenger Car,0,0,123433,3.262,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q33__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,33,very_far,4x4 SUV,0,123433,123433,553.806,4.487,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,33,very_far,Rigid Box Truck,0,0,123433,3.110,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q34__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,34,very_far,AGV,0,0,131784,7.273,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q34__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,34,very_far,Passenger Car,0,0,131784,1.895,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q34__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,34,very_far,4x4 SUV,0,131784,131784,564.648,4.285,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,34,very_far,Rigid Box Truck,0,0,131784,1.768,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q35__AGV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,35,very_far,AGV,0,0,144826,4.978,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q35__Passenger_Car,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,35,very_far,Passenger Car,0,0,144826,2.834,0.000,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q35__4x4_SUV,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,35,very_far,4x4 SUV,0,144826,144826,588.492,4.063,1
+mucar_campus__R00_nominal__B3_Iso_VehicleScaled__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,B3_Iso_VehicleScaled,35,very_far,Rigid Box Truck,0,0,144826,2.624,0.000,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q01__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,1,medium,AGV,1,5120,63388,57.527,11.236,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q01__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,1,medium,Passenger Car,1,2313,63388,100.915,43.629,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q01__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,1,medium,4x4 SUV,1,742,63388,34.419,46.387,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,1,medium,Rigid Box Truck,1,1667,63388,162.716,97.610,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q02__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,2,medium,AGV,1,2436,62758,37.118,15.237,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q02__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,2,medium,Passenger Car,1,1860,62758,87.851,47.232,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q02__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,2,medium,4x4 SUV,1,2845,62758,100.562,35.347,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,2,medium,Rigid Box Truck,1,926,62758,100.006,107.998,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q03__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,3,medium,AGV,1,4986,62672,56.428,11.317,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q03__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,3,medium,Passenger Car,1,1296,62672,64.628,49.867,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q03__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,3,medium,4x4 SUV,1,727,62672,37.595,51.713,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,3,medium,Rigid Box Truck,1,1002,62672,94.131,93.943,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q04__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,4,medium,AGV,1,15509,69727,138.897,8.956,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q04__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,4,medium,Passenger Car,1,9303,69727,308.374,33.148,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q04__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,4,medium,4x4 SUV,1,3782,69727,143.886,38.045,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,4,medium,Rigid Box Truck,1,27177,69727,1587.295,58.406,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q05__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,5,medium,AGV,1,53131,79663,427.577,8.048,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q05__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,5,medium,Passenger Car,0,79663,79663,1628.025,20.436,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q05__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,5,medium,4x4 SUV,0,79663,79663,1838.596,23.080,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,5,medium,Rigid Box Truck,0,79663,79663,3657.168,45.908,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q16__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,16,far,AGV,0,112694,112694,625.947,5.554,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q16__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,16,far,Passenger Car,0,112694,112694,1740.014,15.440,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q16__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,16,far,4x4 SUV,0,112694,112694,1771.090,15.716,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,16,far,Rigid Box Truck,0,67745,112694,2375.305,35.062,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q17__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,17,far,AGV,0,97531,97531,541.798,5.555,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q17__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,17,far,Passenger Car,0,44731,97531,649.355,14.517,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q17__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,17,far,4x4 SUV,0,97531,97531,1672.429,17.148,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,17,far,Rigid Box Truck,0,7032,97531,226.585,32.222,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q18__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,18,far,AGV,0,110893,110893,764.238,6.892,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q18__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,18,far,Passenger Car,0,110893,110893,2249.964,20.290,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q18__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,18,far,4x4 SUV,0,110893,110893,2250.345,20.293,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,18,far,Rigid Box Truck,0,110893,110893,5160.459,46.535,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q19__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,19,far,AGV,0,110921,110921,648.299,5.845,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q19__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,19,far,Passenger Car,0,110921,110921,1754.246,15.815,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q19__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,19,far,4x4 SUV,0,110921,110921,2570.938,23.178,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,19,far,Rigid Box Truck,0,67560,110921,2357.707,34.898,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q20__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,20,far,AGV,0,107662,107662,806.605,7.492,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q20__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,20,far,Passenger Car,0,107662,107662,2234.564,20.755,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q20__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,20,far,4x4 SUV,0,107662,107662,3118.812,28.969,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,20,far,Rigid Box Truck,0,107662,107662,5358.064,49.767,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q31__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,31,very_far,AGV,0,142028,142028,916.657,6.454,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q31__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,31,very_far,Passenger Car,0,142028,142028,2666.323,18.773,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q31__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,31,very_far,4x4 SUV,0,142028,142028,3087.742,21.740,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,31,very_far,Rigid Box Truck,0,142028,142028,6276.952,44.195,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q32__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,32,very_far,AGV,0,120783,120783,693.049,5.738,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q32__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,32,very_far,Passenger Car,0,119292,120783,1847.562,15.488,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q32__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,32,very_far,4x4 SUV,0,120783,120783,1952.979,16.169,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,32,very_far,Rigid Box Truck,0,67689,120783,2340.589,34.579,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q33__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,33,very_far,AGV,0,123433,123433,726.792,5.888,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q33__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,33,very_far,Passenger Car,0,121186,123433,1861.114,15.358,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q33__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,33,very_far,4x4 SUV,0,123433,123433,2582.047,20.919,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,33,very_far,Rigid Box Truck,0,67340,123433,2346.844,34.851,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q34__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,34,very_far,AGV,0,131784,131784,837.884,6.358,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q34__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,34,very_far,Passenger Car,0,131784,131784,2528.586,19.187,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q34__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,34,very_far,4x4 SUV,0,131784,131784,2977.590,22.594,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,34,very_far,Rigid Box Truck,0,131784,131784,5860.970,44.474,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q35__AGV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,35,very_far,AGV,0,144826,144826,838.289,5.788,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q35__Passenger_Car,mucar_campus,R00_nominal,B4_SE2_SinglePlane,35,very_far,Passenger Car,0,119292,144826,1849.460,15.504,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q35__4x4_SUV,mucar_campus,R00_nominal,B4_SE2_SinglePlane,35,very_far,4x4 SUV,0,144826,144826,2452.216,16.932,1
+mucar_campus__R00_nominal__B4_SE2_SinglePlane__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,B4_SE2_SinglePlane,35,very_far,Rigid Box Truck,0,67689,144826,2341.955,34.599,1
+mucar_campus__R00_nominal__A1_NoBelly__Q01__AGV,mucar_campus,R00_nominal,A1_NoBelly,1,medium,AGV,1,4996,63388,60.572,12.124,1
+mucar_campus__R00_nominal__A1_NoBelly__Q01__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,1,medium,Passenger Car,1,1394,63388,44.438,31.878,1
+mucar_campus__R00_nominal__A1_NoBelly__Q01__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,1,medium,4x4 SUV,1,540,63388,23.011,42.613,1
+mucar_campus__R00_nominal__A1_NoBelly__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,1,medium,Rigid Box Truck,1,512,63388,34.962,68.285,1
+mucar_campus__R00_nominal__A1_NoBelly__Q02__AGV,mucar_campus,R00_nominal,A1_NoBelly,2,medium,AGV,1,2431,62758,38.381,15.788,1
+mucar_campus__R00_nominal__A1_NoBelly__Q02__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,2,medium,Passenger Car,1,1828,62758,53.317,29.167,1
+mucar_campus__R00_nominal__A1_NoBelly__Q02__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,2,medium,4x4 SUV,1,2768,62758,63.329,22.879,1
+mucar_campus__R00_nominal__A1_NoBelly__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,2,medium,Rigid Box Truck,1,836,62758,52.685,63.020,1
+mucar_campus__R00_nominal__A1_NoBelly__Q03__AGV,mucar_campus,R00_nominal,A1_NoBelly,3,medium,AGV,1,4485,62672,56.067,12.501,1
+mucar_campus__R00_nominal__A1_NoBelly__Q03__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,3,medium,Passenger Car,1,1789,62672,53.109,29.687,1
+mucar_campus__R00_nominal__A1_NoBelly__Q03__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,3,medium,4x4 SUV,1,772,62672,29.556,38.285,1
+mucar_campus__R00_nominal__A1_NoBelly__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,3,medium,Rigid Box Truck,1,569,62672,38.051,66.874,1
+mucar_campus__R00_nominal__A1_NoBelly__Q04__AGV,mucar_campus,R00_nominal,A1_NoBelly,4,medium,AGV,1,14905,69727,147.352,9.886,1
+mucar_campus__R00_nominal__A1_NoBelly__Q04__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,4,medium,Passenger Car,1,5551,69727,138.022,24.864,1
+mucar_campus__R00_nominal__A1_NoBelly__Q04__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,4,medium,4x4 SUV,1,3215,69727,82.336,25.610,1
+mucar_campus__R00_nominal__A1_NoBelly__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,4,medium,Rigid Box Truck,1,2213,69727,124.371,56.200,1
+mucar_campus__R00_nominal__A1_NoBelly__Q05__AGV,mucar_campus,R00_nominal,A1_NoBelly,5,medium,AGV,1,55255,79663,484.848,8.775,1
+mucar_campus__R00_nominal__A1_NoBelly__Q05__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,5,medium,Passenger Car,0,79663,79663,945.451,11.868,1
+mucar_campus__R00_nominal__A1_NoBelly__Q05__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,5,medium,4x4 SUV,0,79663,79663,1230.749,15.449,1
+mucar_campus__R00_nominal__A1_NoBelly__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,5,medium,Rigid Box Truck,0,79663,79663,1717.340,21.558,1
+mucar_campus__R00_nominal__A1_NoBelly__Q16__AGV,mucar_campus,R00_nominal,A1_NoBelly,16,far,AGV,0,112694,112694,659.882,5.856,1
+mucar_campus__R00_nominal__A1_NoBelly__Q16__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,16,far,Passenger Car,0,78716,112694,839.401,10.664,1
+mucar_campus__R00_nominal__A1_NoBelly__Q16__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,16,far,4x4 SUV,0,112694,112694,1326.728,11.773,1
+mucar_campus__R00_nominal__A1_NoBelly__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,16,far,Rigid Box Truck,0,40714,112694,765.922,18.812,1
+mucar_campus__R00_nominal__A1_NoBelly__Q17__AGV,mucar_campus,R00_nominal,A1_NoBelly,17,far,AGV,0,97531,97531,536.126,5.497,1
+mucar_campus__R00_nominal__A1_NoBelly__Q17__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,17,far,Passenger Car,0,15663,97531,149.622,9.553,1
+mucar_campus__R00_nominal__A1_NoBelly__Q17__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,17,far,4x4 SUV,0,31647,97531,300.610,9.499,1
+mucar_campus__R00_nominal__A1_NoBelly__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,17,far,Rigid Box Truck,0,1,97531,13.006,13006.254,1
+mucar_campus__R00_nominal__A1_NoBelly__Q18__AGV,mucar_campus,R00_nominal,A1_NoBelly,18,far,AGV,0,110893,110893,787.339,7.100,1
+mucar_campus__R00_nominal__A1_NoBelly__Q18__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,18,far,Passenger Car,0,110893,110893,1350.690,12.180,1
+mucar_campus__R00_nominal__A1_NoBelly__Q18__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,18,far,4x4 SUV,0,110893,110893,1462.947,13.192,1
+mucar_campus__R00_nominal__A1_NoBelly__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,18,far,Rigid Box Truck,0,110893,110893,2608.486,23.523,1
+mucar_campus__R00_nominal__A1_NoBelly__Q19__AGV,mucar_campus,R00_nominal,A1_NoBelly,19,far,AGV,0,110921,110921,635.460,5.729,1
+mucar_campus__R00_nominal__A1_NoBelly__Q19__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,19,far,Passenger Car,0,77450,110921,845.214,10.913,1
+mucar_campus__R00_nominal__A1_NoBelly__Q19__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,19,far,4x4 SUV,0,110921,110921,1799.851,16.226,1
+mucar_campus__R00_nominal__A1_NoBelly__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,19,far,Rigid Box Truck,0,9,110921,12.369,1374.388,1
+mucar_campus__R00_nominal__A1_NoBelly__Q20__AGV,mucar_campus,R00_nominal,A1_NoBelly,20,far,AGV,0,107662,107662,859.688,7.985,1
+mucar_campus__R00_nominal__A1_NoBelly__Q20__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,20,far,Passenger Car,0,0,107662,13.114,0.000,1
+mucar_campus__R00_nominal__A1_NoBelly__Q20__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,20,far,4x4 SUV,0,107662,107662,1988.704,18.472,1
+mucar_campus__R00_nominal__A1_NoBelly__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,20,far,Rigid Box Truck,0,107662,107662,2386.854,22.170,1
+mucar_campus__R00_nominal__A1_NoBelly__Q31__AGV,mucar_campus,R00_nominal,A1_NoBelly,31,very_far,AGV,0,142028,142028,1018.858,7.174,1
+mucar_campus__R00_nominal__A1_NoBelly__Q31__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,31,very_far,Passenger Car,0,142028,142028,1437.972,10.125,1
+mucar_campus__R00_nominal__A1_NoBelly__Q31__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,31,very_far,4x4 SUV,0,142028,142028,2127.717,14.981,1
+mucar_campus__R00_nominal__A1_NoBelly__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,31,very_far,Rigid Box Truck,0,142028,142028,2976.692,20.958,1
+mucar_campus__R00_nominal__A1_NoBelly__Q32__AGV,mucar_campus,R00_nominal,A1_NoBelly,32,very_far,AGV,0,120783,120783,745.863,6.175,1
+mucar_campus__R00_nominal__A1_NoBelly__Q32__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,32,very_far,Passenger Car,0,78571,120783,856.882,10.906,1
+mucar_campus__R00_nominal__A1_NoBelly__Q32__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,32,very_far,4x4 SUV,0,120783,120783,1485.254,12.297,1
+mucar_campus__R00_nominal__A1_NoBelly__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,32,very_far,Rigid Box Truck,0,9,120783,13.155,1461.622,1
+mucar_campus__R00_nominal__A1_NoBelly__Q33__AGV,mucar_campus,R00_nominal,A1_NoBelly,33,very_far,AGV,0,123433,123433,731.211,5.924,1
+mucar_campus__R00_nominal__A1_NoBelly__Q33__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,33,very_far,Passenger Car,0,79012,123433,852.612,10.791,1
+mucar_campus__R00_nominal__A1_NoBelly__Q33__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,33,very_far,4x4 SUV,0,123433,123433,1871.458,15.162,1
+mucar_campus__R00_nominal__A1_NoBelly__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,33,very_far,Rigid Box Truck,0,40749,123433,772.961,18.969,1
+mucar_campus__R00_nominal__A1_NoBelly__Q34__AGV,mucar_campus,R00_nominal,A1_NoBelly,34,very_far,AGV,0,131784,131784,958.845,7.276,1
+mucar_campus__R00_nominal__A1_NoBelly__Q34__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,34,very_far,Passenger Car,0,131784,131784,1386.183,10.519,1
+mucar_campus__R00_nominal__A1_NoBelly__Q34__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,34,very_far,4x4 SUV,0,131784,131784,2044.873,15.517,1
+mucar_campus__R00_nominal__A1_NoBelly__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,34,very_far,Rigid Box Truck,0,131784,131784,2718.212,20.626,1
+mucar_campus__R00_nominal__A1_NoBelly__Q35__AGV,mucar_campus,R00_nominal,A1_NoBelly,35,very_far,AGV,0,144826,144826,888.088,6.132,1
+mucar_campus__R00_nominal__A1_NoBelly__Q35__Passenger_Car,mucar_campus,R00_nominal,A1_NoBelly,35,very_far,Passenger Car,0,78571,144826,856.150,10.897,1
+mucar_campus__R00_nominal__A1_NoBelly__Q35__4x4_SUV,mucar_campus,R00_nominal,A1_NoBelly,35,very_far,4x4 SUV,0,144826,144826,1807.359,12.480,1
+mucar_campus__R00_nominal__A1_NoBelly__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,A1_NoBelly,35,very_far,Rigid Box Truck,0,9,144826,13.143,1460.365,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q01__AGV,mucar_campus,R00_nominal,A2_NoCanopy,1,medium,AGV,1,5048,63388,103.944,20.591,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q01__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,1,medium,Passenger Car,1,1544,63388,95.335,61.746,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q01__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,1,medium,4x4 SUV,1,550,63388,35.272,64.130,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,1,medium,Rigid Box Truck,1,491,63388,59.313,120.801,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q02__AGV,mucar_campus,R00_nominal,A2_NoCanopy,2,medium,AGV,1,2454,62758,63.397,25.834,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q02__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,2,medium,Passenger Car,1,1820,62758,124.375,68.338,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q02__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,2,medium,4x4 SUV,1,2771,62758,145.565,52.532,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,2,medium,Rigid Box Truck,1,853,62758,107.860,126.448,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q03__AGV,mucar_campus,R00_nominal,A2_NoCanopy,3,medium,AGV,1,4466,62672,95.259,21.330,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q03__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,3,medium,Passenger Car,1,1559,62672,100.508,64.469,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q03__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,3,medium,4x4 SUV,1,616,62672,43.983,71.401,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,3,medium,Rigid Box Truck,1,613,62672,61.116,99.700,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q04__AGV,mucar_campus,R00_nominal,A2_NoCanopy,4,medium,AGV,1,15052,69727,275.033,18.272,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q04__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,4,medium,Passenger Car,1,5208,69727,333.036,63.947,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q04__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,4,medium,4x4 SUV,1,3458,69727,221.680,64.106,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,4,medium,Rigid Box Truck,1,2626,69727,300.406,114.397,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q05__AGV,mucar_campus,R00_nominal,A2_NoCanopy,5,medium,AGV,1,55427,79663,841.289,15.178,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q05__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,5,medium,Passenger Car,0,79663,79663,2163.345,27.156,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q05__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,5,medium,4x4 SUV,0,79663,79663,2898.828,36.389,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,5,medium,Rigid Box Truck,0,79663,79663,3392.085,42.580,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q16__AGV,mucar_campus,R00_nominal,A2_NoCanopy,16,far,AGV,0,112694,112694,1047.385,9.294,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q16__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,16,far,Passenger Car,0,78866,112694,2042.292,25.896,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q16__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,16,far,4x4 SUV,0,112694,112694,3020.941,26.807,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,16,far,Rigid Box Truck,0,40730,112694,1748.878,42.938,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q17__AGV,mucar_campus,R00_nominal,A2_NoCanopy,17,far,AGV,0,97531,97531,854.333,8.760,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q17__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,17,far,Passenger Car,0,15745,97531,276.463,17.559,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q17__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,17,far,4x4 SUV,0,29545,97531,513.708,17.387,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,17,far,Rigid Box Truck,0,1,97531,12.341,12340.925,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q18__AGV,mucar_campus,R00_nominal,A2_NoCanopy,18,far,AGV,0,110893,110893,1311.501,11.827,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q18__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,18,far,Passenger Car,0,110893,110893,2928.973,26.413,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q18__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,18,far,4x4 SUV,0,110893,110893,3094.678,27.907,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,18,far,Rigid Box Truck,0,110893,110893,5434.918,49.010,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q19__AGV,mucar_campus,R00_nominal,A2_NoCanopy,19,far,AGV,0,110921,110921,1006.334,9.073,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q19__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,19,far,Passenger Car,0,77180,110921,2067.813,26.792,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q19__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,19,far,4x4 SUV,0,110921,110921,3877.863,34.961,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,19,far,Rigid Box Truck,0,9,110921,11.323,1258.114,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q20__AGV,mucar_campus,R00_nominal,A2_NoCanopy,20,far,AGV,0,107662,107662,1475.189,13.702,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q20__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,20,far,Passenger Car,0,0,107662,12.992,0.000,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q20__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,20,far,4x4 SUV,0,107662,107662,4849.849,45.047,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,20,far,Rigid Box Truck,0,107662,107662,4929.615,45.788,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q31__AGV,mucar_campus,R00_nominal,A2_NoCanopy,31,very_far,AGV,0,142028,142028,1671.115,11.766,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q31__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,31,very_far,Passenger Car,0,142028,142028,3234.790,22.776,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q31__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,31,very_far,4x4 SUV,0,142028,142028,5018.117,35.332,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,31,very_far,Rigid Box Truck,0,142028,142028,5960.483,41.967,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q32__AGV,mucar_campus,R00_nominal,A2_NoCanopy,32,very_far,AGV,0,120783,120783,1193.981,9.885,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q32__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,32,very_far,Passenger Car,0,78889,120783,2091.723,26.515,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q32__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,32,very_far,4x4 SUV,0,120783,120783,3352.448,27.756,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,32,very_far,Rigid Box Truck,0,9,120783,12.581,1397.902,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q33__AGV,mucar_campus,R00_nominal,A2_NoCanopy,33,very_far,AGV,0,123433,123433,1163.265,9.424,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q33__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,33,very_far,Passenger Car,0,78804,123433,2092.672,26.555,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q33__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,33,very_far,4x4 SUV,0,123433,123433,4105.133,33.258,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,33,very_far,Rigid Box Truck,0,40619,123433,1739.948,42.836,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q34__AGV,mucar_campus,R00_nominal,A2_NoCanopy,34,very_far,AGV,0,131784,131784,1568.597,11.903,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q34__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,34,very_far,Passenger Car,0,131784,131784,3137.000,23.804,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q34__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,34,very_far,4x4 SUV,0,131784,131784,4856.066,36.849,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,34,very_far,Rigid Box Truck,0,131784,131784,5390.427,40.903,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q35__AGV,mucar_campus,R00_nominal,A2_NoCanopy,35,very_far,AGV,0,144826,144826,1397.013,9.646,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q35__Passenger_Car,mucar_campus,R00_nominal,A2_NoCanopy,35,very_far,Passenger Car,0,78889,144826,2091.630,26.514,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q35__4x4_SUV,mucar_campus,R00_nominal,A2_NoCanopy,35,very_far,4x4 SUV,0,144826,144826,4008.777,27.680,1
+mucar_campus__R00_nominal__A2_NoCanopy__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,A2_NoCanopy,35,very_far,Rigid Box Truck,0,9,144826,12.883,1431.435,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q01__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,1,medium,AGV,1,5048,63388,90.826,17.992,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q01__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,1,medium,Passenger Car,1,1544,63388,83.652,54.179,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q01__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,1,medium,4x4 SUV,1,550,63388,23.274,42.317,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,1,medium,Rigid Box Truck,1,483,63388,47.683,98.722,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q02__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,2,medium,AGV,1,2454,62758,50.775,20.691,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q02__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,2,medium,Passenger Car,1,1820,62758,112.818,61.988,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q02__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,2,medium,4x4 SUV,1,2771,62758,132.651,47.871,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,2,medium,Rigid Box Truck,1,841,62758,94.337,112.172,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q03__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,3,medium,AGV,1,4466,62672,81.896,18.338,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q03__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,3,medium,Passenger Car,1,1559,62672,88.664,56.872,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q03__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,3,medium,4x4 SUV,1,616,62672,31.325,50.853,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,3,medium,Rigid Box Truck,1,527,62672,43.048,81.685,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q04__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,4,medium,AGV,1,15052,69727,258.662,17.185,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q04__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,4,medium,Passenger Car,1,5208,69727,319.608,61.369,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q04__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,4,medium,4x4 SUV,1,3458,69727,207.370,59.968,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,4,medium,Rigid Box Truck,1,2667,69727,296.026,110.996,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q05__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,5,medium,AGV,1,55966,79663,818.587,14.627,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q05__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,5,medium,Passenger Car,0,79663,79663,2141.874,26.887,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q05__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,5,medium,4x4 SUV,0,79663,79663,2903.695,36.450,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,5,medium,Rigid Box Truck,0,79663,79663,3366.207,42.256,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q16__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,16,far,AGV,0,112694,112694,1036.150,9.194,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q16__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,16,far,Passenger Car,0,78866,112694,2014.755,25.547,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q16__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,16,far,4x4 SUV,0,112694,112694,2915.035,25.867,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,16,far,Rigid Box Truck,0,40730,112694,1725.358,42.361,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q17__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,17,far,AGV,0,97531,97531,862.210,8.840,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q17__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,17,far,Passenger Car,0,15734,97531,264.984,16.842,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q17__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,17,far,4x4 SUV,0,29555,97531,494.318,16.725,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,17,far,Rigid Box Truck,0,1,97531,1.503,1503.311,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q18__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,18,far,AGV,0,110893,110893,1266.384,11.420,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q18__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,18,far,Passenger Car,0,110893,110893,2906.562,26.211,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q18__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,18,far,4x4 SUV,0,110893,110893,3061.385,27.607,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,18,far,Rigid Box Truck,0,110893,110893,5380.037,48.516,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q19__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,19,far,AGV,0,110921,110921,1049.979,9.466,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q19__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,19,far,Passenger Car,0,77224,110921,2043.558,26.463,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q19__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,19,far,4x4 SUV,0,110921,110921,3795.151,34.215,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,19,far,Rigid Box Truck,0,9,110921,1.789,198.736,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q20__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,20,far,AGV,0,107662,107662,1447.698,13.447,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q20__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,20,far,Passenger Car,0,0,107662,1.496,0.000,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q20__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,20,far,4x4 SUV,0,107662,107662,4941.487,45.898,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,20,far,Rigid Box Truck,0,107662,107662,4903.378,45.544,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q31__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,31,very_far,AGV,0,142028,142028,1610.477,11.339,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q31__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,31,very_far,Passenger Car,0,142028,142028,3240.225,22.814,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q31__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,31,very_far,4x4 SUV,0,142028,142028,5886.542,41.446,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,31,very_far,Rigid Box Truck,0,142028,142028,6242.505,43.953,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q32__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,32,very_far,AGV,0,120783,120783,1125.500,9.318,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q32__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,32,very_far,Passenger Car,0,78906,120783,2065.704,26.179,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q32__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,32,very_far,4x4 SUV,0,120783,120783,3293.535,27.268,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,32,very_far,Rigid Box Truck,0,9,120783,1.816,201.824,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q33__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,33,very_far,AGV,0,123433,123433,1196.121,9.690,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q33__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,33,very_far,Passenger Car,0,78804,123433,2064.419,26.197,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q33__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,33,very_far,4x4 SUV,0,123433,123433,4056.603,32.865,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,33,very_far,Rigid Box Truck,0,40619,123433,1719.186,42.325,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q34__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,34,very_far,AGV,0,131784,131784,1479.469,11.226,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q34__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,34,very_far,Passenger Car,0,131784,131784,3244.580,24.620,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q34__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,34,very_far,4x4 SUV,0,131784,131784,5481.330,41.593,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,34,very_far,Rigid Box Truck,0,131784,131784,5845.610,44.358,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q35__AGV,mucar_campus,R00_nominal,A3_EuclidHeuristic,35,very_far,AGV,0,144826,144826,1384.163,9.557,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q35__Passenger_Car,mucar_campus,R00_nominal,A3_EuclidHeuristic,35,very_far,Passenger Car,0,78915,144826,2067.570,26.200,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q35__4x4_SUV,mucar_campus,R00_nominal,A3_EuclidHeuristic,35,very_far,4x4 SUV,0,144826,144826,4014.475,27.719,1
+mucar_campus__R00_nominal__A3_EuclidHeuristic__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,A3_EuclidHeuristic,35,very_far,Rigid Box Truck,0,9,144826,1.804,200.427,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q01__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,1,medium,AGV,1,5048,63388,67.500,13.372,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q01__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,1,medium,Passenger Car,1,1544,63388,47.900,31.023,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q01__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,1,medium,4x4 SUV,1,550,63388,26.048,47.360,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q01__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,1,medium,Rigid Box Truck,1,483,63388,33.893,70.171,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q02__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,2,medium,AGV,1,2454,62758,44.910,18.301,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q02__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,2,medium,Passenger Car,1,1820,62758,61.830,33.972,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q02__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,2,medium,4x4 SUV,1,2771,62758,74.578,26.914,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q02__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,2,medium,Rigid Box Truck,1,841,62758,52.687,62.648,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q03__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,3,medium,AGV,1,4466,62672,62.744,14.049,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q03__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,3,medium,Passenger Car,1,1559,62672,51.087,32.769,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q03__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,3,medium,4x4 SUV,1,616,62672,29.846,48.451,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q03__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,3,medium,Rigid Box Truck,0,1,62672,12.275,12274.924,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q04__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,4,medium,AGV,1,15052,69727,162.855,10.819,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q04__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,4,medium,Passenger Car,1,5203,69727,152.250,29.262,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q04__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,4,medium,4x4 SUV,1,3458,69727,104.421,30.197,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q04__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,4,medium,Rigid Box Truck,1,1996,69727,121.561,60.902,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q05__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,5,medium,AGV,1,42500,79663,427.916,10.069,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q05__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,5,medium,Passenger Car,0,68495,79663,1195.436,17.453,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q05__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,5,medium,4x4 SUV,0,79663,79663,1662.954,20.875,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q05__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,5,medium,Rigid Box Truck,0,9553,79663,290.348,30.393,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q16__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,16,far,AGV,0,112694,112694,830.081,7.366,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q16__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,16,far,Passenger Car,0,1897,112694,52.377,27.610,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q16__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,16,far,4x4 SUV,0,112694,112694,2307.904,20.479,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q16__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,16,far,Rigid Box Truck,0,38,112694,14.125,371.716,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q17__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,17,far,AGV,0,97531,97531,823.998,8.449,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q17__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,17,far,Passenger Car,0,1,97531,13.138,13138.050,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q17__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,17,far,4x4 SUV,0,347,97531,22.758,65.586,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q17__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,17,far,Rigid Box Truck,0,1,97531,13.090,13089.509,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q18__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,18,far,AGV,0,110893,110893,954.590,8.608,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q18__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,18,far,Passenger Car,0,2381,110893,67.721,28.442,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q18__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,18,far,4x4 SUV,1,41471,110893,870.704,20.996,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q18__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,18,far,Rigid Box Truck,0,295,110893,24.744,83.879,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q19__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,19,far,AGV,0,110921,110921,895.162,8.070,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q19__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,19,far,Passenger Car,0,10,110921,13.133,1313.316,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q19__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,19,far,4x4 SUV,0,12,110921,16.647,1387.255,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q19__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,19,far,Rigid Box Truck,0,1,110921,12.311,12310.893,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q20__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,20,far,AGV,0,107662,107662,1059.500,9.841,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q20__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,20,far,Passenger Car,0,0,107662,13.045,0.000,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q20__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,20,far,4x4 SUV,1,101451,107662,2422.683,23.880,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q20__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,20,far,Rigid Box Truck,0,12,107662,13.329,1110.739,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q31__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,31,very_far,AGV,0,142028,142028,1235.060,8.696,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q31__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,31,very_far,Passenger Car,0,6,142028,13.841,2306.849,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q31__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,31,very_far,4x4 SUV,0,142028,142028,3089.885,21.755,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q31__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,31,very_far,Rigid Box Truck,0,67,142028,16.054,239.617,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q32__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,32,very_far,AGV,0,120783,120783,918.041,7.601,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q32__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,32,very_far,Passenger Car,0,14,120783,13.439,959.919,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q32__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,32,very_far,4x4 SUV,0,120783,120783,2441.844,20.217,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q32__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,32,very_far,Rigid Box Truck,0,1,120783,13.117,13117.026,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q33__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,33,very_far,AGV,0,123433,123433,961.724,7.791,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q33__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,33,very_far,Passenger Car,0,59,123433,14.359,243.381,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q33__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,33,very_far,4x4 SUV,0,985,123433,42.208,42.851,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q33__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,33,very_far,Rigid Box Truck,0,3,123433,12.354,4117.902,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q34__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,34,very_far,AGV,0,131784,131784,1141.969,8.665,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q34__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,34,very_far,Passenger Car,0,69045,131784,1188.266,17.210,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q34__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,34,very_far,4x4 SUV,0,131784,131784,2910.255,22.084,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q34__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,34,very_far,Rigid Box Truck,0,6518,131784,201.387,30.897,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q35__AGV,mucar_campus,R00_nominal,A4_ForwardOnly,35,very_far,AGV,0,144826,144826,1107.132,7.645,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q35__Passenger_Car,mucar_campus,R00_nominal,A4_ForwardOnly,35,very_far,Passenger Car,0,14,144826,13.316,951.174,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q35__4x4_SUV,mucar_campus,R00_nominal,A4_ForwardOnly,35,very_far,4x4 SUV,0,144826,144826,2880.765,19.891,1
+mucar_campus__R00_nominal__A4_ForwardOnly__Q35__Rigid_Box_Truck,mucar_campus,R00_nominal,A4_ForwardOnly,35,very_far,Rigid Box Truck,0,1,144826,13.149,13148.666,1

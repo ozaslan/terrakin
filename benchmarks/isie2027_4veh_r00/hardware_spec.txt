@@ -1,0 +1,21 @@
+# TerraKin ISIE 2027 4-Vehicle Benchmark Hardware & Software Environment
+recorded_utc: 2026-12-12T23:18:49Z
+execution_mode: single_workstation_all_5_maps (OMP_NUM_THREADS=14 parallel campaign + strictly isolated 1-thread CPU timing via --plan-timing-pass)
+os_kernel: Linux 7.0.0-44-generic x86_64 GNU/Linux
+Architecture:                            x86_64
+CPU(s):                                  16
+Model name:                              AMD Ryzen 7 4800U with Radeon Graphics
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+CPU max MHz:                             1800.0000
+L1d cache:                               256 KiB (8 instances)
+L2 cache:                                4 MiB (8 instances)
+L3 cache:                                8 MiB (2 instances)
+NUMA node0 CPU(s):                       0-15
+--- memory (free -h) ---
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi       1.5Gi        57Gi        13Mi       3.6Gi        60Gi
+Swap:          4.0Gi          0B       4.0Gi
+--- compiler ---
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0

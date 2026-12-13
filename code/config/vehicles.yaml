@@ -1,0 +1,105 @@
+# Heterogeneous ground vehicle archetypes for terrain kinodynamic planning.
+# All geometric dimensions are in meters, angles in degrees, speeds in m/s,
+# accelerations in m/s^2, and masses in kg.
+
+vehicles:
+  - name: sedan_car
+    locomotion: wheeled_ackermann
+    length: 4.50
+    width: 1.85
+    height: 1.48
+    wheelbase: 2.70
+    track_width: 1.58
+    ground_clearance: 0.15
+    min_turning_radius: 5.40
+    mass_kg: 1550.0
+    max_speed: 22.0
+    max_accel: 3.0
+    max_pitch_deg: 14.0
+    max_roll_deg: 12.0
+    max_step_height: 0.10
+    max_roughness: 0.04
+    surface_cost_multiplier:
+      asphalt: 1.0
+      gravel: 1.4
+      soil: 2.5
+      low_vegetation: 3.5
+      rock: 100.0
+      obstacle: 1000.0
+      unknown: 4.0
+
+  - name: ambulance
+    locomotion: wheeled_ackermann
+    length: 6.20
+    width: 2.25
+    height: 2.75
+    wheelbase: 3.66
+    track_width: 1.80
+    ground_clearance: 0.19
+    min_turning_radius: 7.00
+    mass_kg: 4200.0
+    max_speed: 25.0
+    max_accel: 2.4
+    max_pitch_deg: 12.0
+    max_roll_deg: 9.0
+    max_step_height: 0.12
+    max_roughness: 0.03
+    surface_cost_multiplier:
+      asphalt: 1.0
+      gravel: 1.6
+      soil: 3.5
+      low_vegetation: 5.0
+      rock: 100.0
+      obstacle: 1000.0
+      unknown: 5.0
+
+  - name: semi_truck
+    locomotion: wheeled_articulated
+    length: 16.50
+    width: 2.55
+    height: 4.00
+    wheelbase: 6.20
+    track_width: 2.10
+    ground_clearance: 0.28
+    min_turning_radius: 12.50
+    mass_kg: 32000.0
+    max_speed: 18.0
+    max_accel: 1.1
+    max_pitch_deg: 8.0
+    max_roll_deg: 6.5
+    max_step_height: 0.10
+    max_roughness: 0.035
+    surface_cost_multiplier:
+      asphalt: 1.0
+      gravel: 2.2
+      soil: 100.0
+      low_vegetation: 100.0
+      rock: 1000.0
+      obstacle: 1000.0
+      unknown: 100.0
+
+  - name: tracked_excavator
+    locomotion: tracked_skid_steer
+    length: 5.20
+    width: 2.98
+    height: 3.10
+    wheelbase: 3.85
+    track_width: 2.38
+    ground_clearance: 0.46
+    min_turning_radius: 0.0
+    mass_kg: 22000.0
+    max_speed: 1.5
+    max_accel: 0.6
+    max_pitch_deg: 30.0
+    max_roll_deg: 22.0
+    max_step_height: 0.42
+    max_roughness: 0.18
+    surface_cost_multiplier:
+      asphalt: 1.2
+      gravel: 1.0
+      soil: 1.05
+      low_vegetation: 1.15
+      rock: 2.2
+      obstacle: 1000.0
+      unknown: 1.8
+

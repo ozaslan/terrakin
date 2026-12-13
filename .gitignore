@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+code/build/
+cmake-build-*/
+compile_commands.json
+*.o
+*.a
+*.so
+
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Large point clouds and binary terrain caches (download GOOSE separately)
+*.ply
+*.pcd
+*.laz
+*.las
+*.tkoc
+*.tkpc
+*.tkmap
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+*~

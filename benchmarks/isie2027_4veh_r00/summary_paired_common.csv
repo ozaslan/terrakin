@@ -1,0 +1,5 @@
+baseline_id,common_solved,baseline_mean_hit_vol_m3,terrakin_mean_hit_vol_m3,reduction_pct,reduction_factor,baseline_only_solved,baseline_only_mean_feas_pct,baseline_only_mean_hit_vol_m3
+B1_Binary_VehicleEDT,159,0.195835,0.090250,53.92,2.170,256,44.88,2.537932
+B2_Iso_FixedHalo,143,0.174273,0.094095,46.01,1.852,59,46.64,1.646027
+B3_Iso_VehicleScaled,155,0.135393,0.083826,38.09,1.615,35,64.18,0.696500
+B4_SE2_SinglePlane,153,0.130349,0.081150,37.74,1.606,16,53.03,0.794388

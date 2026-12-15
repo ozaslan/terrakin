@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TerraKin — Terrain-Aware SE(2) Path Planning on 3D Point Clouds</title>
-  <meta name="description" content="TerraKin: Deterministic terrain-kinematic Hybrid A* path planning in SE(2) for heterogeneous ground vehicles on raw 3D LiDAR point clouds." />
+  <title>TerraKin — Terrain-Aware SE(2) Path Planning for Heterogeneous Ground Vehicles on 3D Point Clouds</title>
+  <meta name="description" content="TerraKin: Deterministic terrain-aware SE(2) Hybrid A* path planning for heterogeneous ground vehicles on 3D LiDAR point clouds." />
   <style>
     :root {
       --navy: #163a68;
@@ -148,6 +148,11 @@
       height: auto;
       display: block;
       border-radius: 5px;
+    }
+
+    .fig-narrow {
+      max-width: 680px;
+      margin: 0 auto;
     }
 
     .caption {
@@ -301,7 +306,7 @@
     <div class="authors">Tolga &Ouml;zaslan &nbsp;&middot;&nbsp; M. Fatih Demirci</div>
     <div class="affiliation">Department of Computer Engineering, Ankara Y&#305;ld&#305;r&#305;m Beyaz&#305;t University, Ankara, T&uuml;rkiye</div>
     <div class="btn-row">
-      <a class="btn btn-primary" href="https://github.com/ozaslan/terrakin">Source Code &amp; Tests (GitHub)</a>
+      <a class="btn btn-primary" href="https://github.com/ozaslan/terrakin">Source Code (GitHub)</a>
       <a class="btn btn-secondary" href="https://github.com/ozaslan/terrakin/tree/main/benchmarks/isie2027_4veh_r00">Benchmark Queries &amp; CSVs</a>
       <a class="btn btn-secondary" href="#results">Quantitative Results</a>
       <a class="btn btn-secondary" href="#citation">BibTeX</a>
@@ -314,26 +319,26 @@
     <div class="teaser-card">
       <img src="assets/fig1_teaser_multi_vehicle.png" alt="TerraKin multi-vehicle path planning on GOOSE Winter Speedway" />
       <div class="caption">
-        <strong>Figure 1.</strong> Multi-vehicle path planning under <strong>TerraKin</strong> across two start&ndash;goal pairs on GOOSE Winter Speedway over the elevation-colored 3D point cloud. In both scenes, the tall Box Truck detours around low tree canopy via an outer wide-radius loop, whereas the SUV, Car, and AGV follow shorter inner corridors beneath the canopy. Gray-shaded bands show each vehicle's 3D swept-volume envelope.
+        <strong>Figure 1.</strong> Vehicle-specific paths planned independently on a shared map under <strong>TerraKin</strong> for two start&ndash;goal pairs on GOOSE Winter Speedway over the elevation-colored 3D point cloud. In both queries, the Box Truck follows a longer outer route around the wooded median, whereas the SUV, Car, and AGV traverse shorter inner corridors. Gray-shaded bands depict each vehicle's sampled 3D swept-volume envelope.
       </div>
     </div>
 
     <div class="kpi-grid">
       <div class="kpi accent">
         <div class="kpi-val">100.0%</div>
-        <div class="kpi-label">Grid-based pose feasibility across all 159 returned TerraKin paths</div>
+        <div class="kpi-label">Sampled grid feasibility across all 159 returned TerraKin paths (61 with MaxPen &lt; 5.0 cm)</div>
       </div>
       <div class="kpi accent">
-        <div class="kpi-val">38%&ndash;54%</div>
-        <div class="kpi-label">Mean 3D swept-volume intrusion reduction on commonly solved tasks vs. B1&ndash;B4</div>
+        <div class="kpi-val">37.7%&ndash;53.9%</div>
+        <div class="kpi-label">Lower mean 3D intersected voxel volume on jointly solved tasks vs. B1&ndash;B4</div>
       </div>
       <div class="kpi">
         <div class="kpi-val">3.38&times;</div>
-        <div class="kpi-label">Median single-thread search speedup over Euclidean guidance (363.0 &rarr; 107.4 ms)</div>
+        <div class="kpi-label">Lower median all-query latency vs. Euclidean heuristic (363.0 &rarr; 107.4 ms via early rejection)</div>
       </div>
       <div class="kpi">
         <div class="kpi-val">8,100 Trials</div>
-        <div class="kpi-label">5 multi-scan GOOSE LiDAR maps (83.15M audit points), 4 vehicle classes, 9 planners</div>
+        <div class="kpi-label">5 GOOSE LiDAR maps (83.15M reference points), 4 vehicle classes, 9 planner profiles</div>
       </div>
     </div>
   </section>
@@ -341,17 +346,14 @@
   <section id="abstract">
     <h2>Abstract</h2>
     <p>
-      Off-road navigation depends on how local terrain geometry and overhead vegetation interact with vehicle dimensions, underbody clearance, and turning radius. Existing planar binary, circular-footprint, and single-plane SE(2) planners inflate obstacles isotropically or fail to separate rocks cleared between the wheels from undercarriage and canopy contacts.
-    </p>
-    <p>
-      We present <strong>TerraKin</strong>, a deterministic Hybrid A* planner in SE(2) on a shared eight-layer point-cloud terrain map for Ackermann and skid-steer vehicles. During search, TerraKin evaluates candidate poses on demand using heading-projected pitch and roll, four-wheel support-plane underbody clearance, and overhead clearance, guided by a consistent vehicle-specific lower-bound terrain potential. We evaluate offline planning across five multi-scan GOOSE 3D LiDAR maps and four vehicle classes (AGV, Car, SUV, and Box Truck) via full-resolution 3D swept-volume audits. All sampled poses on the returned TerraKin paths satisfy grid-based feasibility. On queries solved by both TerraKin and each of four baseline adaptations, TerraKin reduces mean swept-volume intrusion by 38%&ndash;54% while accelerating median all-query search by 3.38&times; over Euclidean guidance.
+      Vehicles with different ground clearances, heights, and turning radii often require distinct routes across the same off-road terrain. We present <strong>TerraKin</strong>, a deterministic SE(2) Hybrid A* planner on a shared multi-layer point-cloud map for Ackermann and skid-steer vehicles. An on-demand evaluator enforces heading-dependent pitch and roll limits, underbody clearance over a wheel support plane, and overhead clearance without precomputed orientation tables. Search is guided by a vehicle-specific terrain heuristic incorporating footprint attitude and clearance limits. Across heterogeneous vehicles on GOOSE LiDAR maps, every returned path satisfied the sampled grid constraints. In 3D swept-volume audits on jointly solved tasks, TerraKin lowered mean intersected voxel volume by 37.7%&ndash;53.9% relative to baseline adaptations, although residual point-cloud intrusions remained. Relative to a Euclidean distance heuristic, the proposed approach reduced median all-query latency by 3.38&times; primarily by terminating disconnected queries before expansion, with slightly higher mean solved-query latency.
     </p>
   </section>
 
   <section id="method">
     <h2>Method Overview</h2>
     <p>
-      TerraKin decouples map representation from vehicle-specific feasibility so an entire heterogeneous fleet plans on one shared 0.50 m eight-layer grid derived directly from raw near-ground 3D LiDAR coordinates (elevation, surface normal, slope, roughness, step height, overhead clearance, surface roughness regime, and upright obstacle occupancy). Rather than precomputing 3D orientation lookup tables, candidate poses are screened lazily in two stages during Hybrid A* expansion, while a continuous four-triangle lower-bound terrain potential on a cos(&pi;/8)-scaled corner graph guides search and rejects disconnected tasks at zero expansions.
+      TerraKin decouples map representation from vehicle-specific feasibility so an entire heterogeneous fleet plans on one shared 0.50 m eight-layer grid derived directly from registered near-ground 3D LiDAR coordinates (elevation, upward unit normal, slope, roughness, step height, overhead clearance, quantized surface roughness regime, and upright-obstacle flag). Rather than precomputing 3D orientation tables, candidate poses are evaluated on demand in two stages during Hybrid A* expansion, while a continuous vehicle-specific 2D terrain heuristic on a cos(&pi;/8)-scaled corner graph guides search and terminates disconnected queries before expansion.
     </p>
 
     <div class="fig-two-col">
@@ -359,14 +361,14 @@
         <h3>Geometric Footprint &amp; Clearance Model</h3>
         <img src="assets/fig2_geometric_model.png" alt="TerraKin oriented footprint and underbody/canopy clearance model" />
         <div class="caption">
-          <strong>Figure 2.</strong> (a) Oriented rectangular checkpoint grid resolving narrow corridors blocked by circular halos. (b) Coupled four-wheel support-plane underbody clearance and overhead canopy clearance under longitudinal pitch.
+          <strong>Figure 2.</strong> (a) Oriented L &times; W body lattice at heading &psi; (K checkpoints, &delta;&#8467; &le; &Delta;/&radic;2), track width w<sub>t</sub>, and inscribed disk (r<sub>in</sub>) fit between obstacle tiles (m<sub>o</sub> = 1) where circular footprints are blocked. (b) Overhead clearance (c<sub>o</sub> &ge; H) and tilted four-wheel support plane z<sub>s</sub> (pitch &phi;<sub>p</sub>) over wheelbase b separate straddled rocks from underbody contacts (c<sub>u</sub> &lt; 0).
         </div>
       </div>
       <div class="figure-card">
-        <h3>Lazy Two-Stage SE(2) Evaluation Cascade</h3>
-        <img src="assets/fig3_evaluation_cascade.png" alt="TerraKin lazy two-stage SE(2) pose evaluation cascade" />
+        <h3>Two-Stage On-Demand SE(2) Evaluation Cascade</h3>
+        <img src="assets/fig3_evaluation_cascade.png" alt="TerraKin two-stage SE(2) pose evaluation cascade" />
         <div class="caption">
-          <strong>Figure 3.</strong> Constant-time nine-point boundary screening (Stage 1) filters obstacles and low canopy before evaluating the full oriented grid, directional pitch/roll limits, and four-wheel underbody clearance (Stage 2).
+          <strong>Figure 3.</strong> Constant-time nine-point boundary prescreening (Stage 1) filters invalid tiles, obstacles, infeasible surface regimes (&mu;<sub>v</sub> &lt; &mu;&#772;), and low overhead clearance before evaluating the full oriented lattice, directional pitch and roll limits, and four-wheel underbody clearance (Stage 2).
         </div>
       </div>
     </div>
@@ -375,13 +377,22 @@
   <section id="results">
     <h2>Experimental Results</h2>
     <p>
-      Four controlled baseline adaptations (B1 Binary EDT, B2 Fixed-Radius Isotropic, B3 Vehicle-Scaled Isotropic, B4 Single-Plane SE(2)) and four ablations (A1&ndash;A4) run inside the identical Hybrid A* engine over the shared terrain map, primitives, and node budget. Full-resolution 3D swept-volume audits evaluate every returned trajectory against ungridded 0.08 m point clouds.
+      Four controlled baseline adaptations (B1 Binary EDT, B2 Fixed-Radius Isotropic, B3 Vehicle-Scaled Isotropic, B4 Single-Plane SE(2)) and four ablated variants (A1&ndash;A4) run inside the common Hybrid A* engine over the shared terrain map, primitives, penalties, and expansion budget. Sampled 3D swept-volume audits evaluate returned trajectories against the pre-downsampled 0.08 m voxel-centroid reference point cloud.
     </p>
 
-    <div class="teaser-card" style="margin: 18px 0 22px;">
-      <img src="assets/fig4_3d_audit_synthesis.png" alt="TerraKin 3D swept-volume audits and quantitative synthesis" />
+    <div class="teaser-card" style="margin: 18px 0 18px;">
+      <img src="assets/fig4_3d_swept_volume_audit.png" alt="TerraKin sampled 3D swept-volume audits for Box Truck and SUV" />
       <div class="caption">
-        <strong>Figure 4.</strong> (a) Box Truck 3D audit on Winter Speedway contrasting canopy intrusion under B1 against clean clearance under TerraKin. (b) SUV 3D audit on Gravel Forest contrasting embankment intrusion under B1 against TerraKin's feasible outer turn. (c) Reachability scaling across geodesic distance tiers D<sub>1</sub>&ndash;D<sub>3</sub>. (d) Median isolated single-thread latency versus geometric safe-success rate (SSR).
+        <strong>Figure 4.</strong> Sampled 3D swept-volume audits on the 0.08 m reference point cloud (red markers denote interior points). (a) Winter Speedway (Q11, Box Truck): TerraKin reduces HitVol from 2.622 m&sup3; to 0.061 m&sup3; and MaxPen from 127.43 cm to 3.49 cm. (b) Gravel Forest (Q09, SUV): the grid-feasible outer turn lowers HitVol from 0.442 m&sup3; to 0.098 m&sup3; while MaxPen rises from 46.77 cm to 75.47 cm.
+      </div>
+    </div>
+
+    <div class="teaser-card" style="margin: 0 0 22px;">
+      <div class="fig-narrow">
+        <img src="assets/fig5_quant_synthesis.png" alt="TerraKin distance tier scaling and latency versus geometric SSR" />
+      </div>
+      <div class="caption">
+        <strong>Figure 5.</strong> Observed solve rates and planning latency across five GOOSE maps. (a) Solve rate SR under TerraKin by distance tier D<sub>1</sub>&ndash;D<sub>3</sub> (Truck denotes Box Truck), where only the AGV and SUV solve one of 75 tasks each in D<sub>3</sub>. (b) Median single-thread planning latency across all 300 timed queries (log scale) versus geometric sampled success rate (SSR).
       </div>
     </div>
 
@@ -389,11 +400,11 @@
       <table>
         <thead>
           <tr>
-            <th>Baseline Comparison (Paired Common-Solved)</th>
-            <th>Common Tasks</th>
+            <th>Baseline Adaptation (Pairwise Matched Tasks)</th>
+            <th>Matched Tasks</th>
             <th>Baseline HitVol (m&sup3;)</th>
             <th>TerraKin HitVol (m&sup3;)</th>
-            <th>Intrusion Reduction</th>
+            <th>Mean HitVol Reduction</th>
             <th>Baseline-Only Feas (%)</th>
           </tr>
         </thead>
@@ -403,7 +414,7 @@
             <td>159</td>
             <td>0.1958</td>
             <td>0.0902</td>
-            <td><strong>&minus;53.9% (2.17&times;)</strong></td>
+            <td><strong>&minus;53.9%</strong></td>
             <td>44.9% (256 tasks)</td>
           </tr>
           <tr>
@@ -411,7 +422,7 @@
             <td>143</td>
             <td>0.1743</td>
             <td>0.0941</td>
-            <td><strong>&minus;46.0% (1.85&times;)</strong></td>
+            <td><strong>&minus;46.0%</strong></td>
             <td>46.6% (59 tasks)</td>
           </tr>
           <tr>
@@ -419,7 +430,7 @@
             <td>155</td>
             <td>0.1354</td>
             <td>0.0838</td>
-            <td><strong>&minus;38.1% (1.62&times;)</strong></td>
+            <td><strong>&minus;38.1%</strong></td>
             <td>64.2% (35 tasks)</td>
           </tr>
           <tr>
@@ -427,12 +438,15 @@
             <td>153</td>
             <td>0.1303</td>
             <td>0.0811</td>
-            <td><strong>&minus;37.7% (1.61&times;)</strong></td>
+            <td><strong>&minus;37.7%</strong></td>
             <td>53.0% (16 tasks)</td>
           </tr>
         </tbody>
       </table>
     </div>
+    <p class="caption">
+      On the 136 five-way common tasks, TerraKin lowers mean HitVol by 39.7%&ndash;58.9% (0.0769 m&sup3; vs. 0.1275&ndash;0.1872 m&sup3;). On the 153 B4-matched tasks, TerraKin yielded lower HitVol on 60, equal on 56, and higher on 37; excluding the 26 Box Truck tasks reduced the mean HitVol advantage over B4 from 37.7% to 4.3% (127 tasks).
+    </p>
 
     <div class="table-wrap">
       <table>
@@ -498,14 +512,14 @@
       </table>
     </div>
     <p class="caption">
-      Across 222 shared endpoint-valid queries between AGV and SUV, 36 are solved by both, 8 exclusively by the AGV (narrow wooded gaps with in-place turns), and 13 exclusively by the SUV (rutted off-road tracks requiring higher ground clearance and attitude bounds), confirming bidirectional non-nested reachability.
+      Across 222 tasks with valid endpoints for both AGV and SUV, 36 were solved in common, 8 only by the AGV, and 13 only by the SUV (165 unsolved by either). The AGV exhausted its expansion budget on all 13 SUV-only tasks, whereas the SUV reached its budget three times and returned Blocked five times on the 8 AGV-only tasks, reflecting both vehicle constraints and finite search budgets rather than certified physical unreachability.
     </p>
   </section>
 
   <section id="reproduce">
     <h2>Build, Unit Tests, and Verification</h2>
     <p>
-      The C++17 codebase builds cleanly with CMake, Eigen3, yaml-cpp, and GoogleTest (plus optional Qt5/OpenGL for the interactive Point Cloud Studio) and ships with 52 CTest targets (51 core GoogleTest cases plus the offscreen studio suite) and a pure-Python verification script reproducing all paper tables directly from the archived CSV records.
+      The C++17 codebase builds with CMake, Eigen3, yaml-cpp, and GoogleTest (plus optional Qt5/OpenGL for the interactive Point Cloud Studio) and ships with 52 CTest targets and a pure-Python script reproducing paper tables directly from the archived CSV records. Raw GOOSE LiDAR scans are obtained separately from <a href="https://goose-dataset.de/">goose-dataset.de</a>.
     </p>
     <pre><code>git clone https://github.com/ozaslan/terrakin.git
 cd terrakin
@@ -513,7 +527,7 @@ cmake -S code -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j$(nproc)
 ctest --test-dir build --output-on-failure
 
-# Reproduce Table III, Table IV, paired HitVol reductions, and latency speedups
+# Reproduce Table III, Table IV, matched HitVol reductions, and timing statistics
 python3 benchmarks/verify_paper_tables.py</code></pre>
   </section>
 
